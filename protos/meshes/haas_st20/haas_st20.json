@@ -320,7 +320,7 @@
      2.0888
     ]
    ],
-   "bytes": 666900,
+   "bytes": 667384,
    "colour": [
     0.05,
     0.05,
@@ -330,8 +330,8 @@
    "material": "black",
    "part": "",
    "transparency": 0.0,
-   "triangles": 8142,
-   "vertices": 8757
+   "triangles": 8146,
+   "vertices": 8765
   },
   "st20_static_dark.obj": {
    "bbox_group_frame": [
@@ -398,7 +398,7 @@
      1.7606
     ]
    ],
-   "bytes": 708169,
+   "bytes": 707661,
    "colour": [
     0.7,
     0.71,
@@ -408,8 +408,8 @@
    "material": "steel",
    "part": "",
    "transparency": 0.0,
-   "triangles": 8488,
-   "vertices": 9223
+   "triangles": 8484,
+   "vertices": 9215
   },
   "st20_static_white.obj": {
    "bbox_group_frame": [

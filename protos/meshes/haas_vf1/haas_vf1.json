@@ -24,8 +24,8 @@
    "cast_shadows": true,
    "colour": [
     0.22,
-    0.23,
-    0.24
+    0.24,
+    0.26
    ],
    "group": "carousel",
    "material": "dark",
@@ -131,9 +131,9 @@
    "bytes": 944101,
    "cast_shadows": true,
    "colour": [
-    0.86,
-    0.87,
-    0.87
+    0.83,
+    0.83,
+    0.81
    ],
    "group": "door_left",
    "material": "white",
@@ -212,9 +212,9 @@
    "bytes": 725766,
    "cast_shadows": true,
    "colour": [
-    0.86,
-    0.87,
-    0.87
+    0.83,
+    0.83,
+    0.81
    ],
    "group": "door_right",
    "material": "white",
@@ -266,9 +266,9 @@
    "bytes": 6142,
    "cast_shadows": true,
    "colour": [
-    0.05,
-    0.05,
-    0.05
+    0.04,
+    0.04,
+    0.045
    ],
    "group": "head",
    "material": "black",
@@ -294,8 +294,8 @@
    "cast_shadows": true,
    "colour": [
     0.22,
-    0.23,
-    0.24
+    0.24,
+    0.26
    ],
    "group": "head",
    "material": "dark",
@@ -375,8 +375,8 @@
    "cast_shadows": true,
    "colour": [
     0.22,
-    0.23,
-    0.24
+    0.24,
+    0.26
    ],
    "group": "saddle",
    "material": "dark",
@@ -416,70 +416,70 @@
    "bbox_group_frame": [
     [
      -0.4178,
-     -1.1949,
+     -1.1319,
      0.0
     ],
     [
-     1.0833,
+     1.0768,
      0.7173,
-     1.8599
+     1.8643
     ]
    ],
-   "bytes": 1127866,
+   "bytes": 1094554,
    "cast_shadows": true,
    "colour": [
-    0.05,
-    0.05,
-    0.05
+    0.04,
+    0.04,
+    0.045
    ],
    "group": "static",
    "material": "black",
    "part": "",
    "transparency": 0.0,
-   "triangles": 12545,
-   "vertices": 14771
+   "triangles": 12252,
+   "vertices": 14338
   },
   "vf1_static_dark.obj": {
    "bbox_group_frame": [
     [
-     -1.1181,
+     -1.1395,
      -1.1949,
      0.0225
     ],
     [
-     1.1425,
+     1.1465,
      1.212,
-     1.8643
+     1.8612
     ]
    ],
-   "bytes": 1688391,
+   "bytes": 1650668,
    "cast_shadows": true,
    "colour": [
     0.22,
-    0.23,
-    0.24
+    0.24,
+    0.26
    ],
    "group": "static",
    "material": "dark",
    "part": "",
    "transparency": 0.0,
-   "triangles": 19617,
-   "vertices": 22556
+   "triangles": 19227,
+   "vertices": 22169
   },
   "vf1_static_grey_1.obj": {
    "bbox_group_frame": [
     [
      -0.3889,
-     -0.7794,
+     -1.1552,
      0.0635
     ],
     [
-     0.3889,
+     0.7189,
      0.6879,
      1.9717
     ]
    ],
-   "bytes": 1870466,
+   "bytes": 1882843,
    "cast_shadows": true,
    "colour": [
     0.5,
@@ -490,8 +490,8 @@
    "material": "grey",
    "part": "",
    "transparency": 0.0,
-   "triangles": 21676,
-   "vertices": 23936
+   "triangles": 21690,
+   "vertices": 24092
   },
   "vf1_static_grey_2.obj": {
    "bbox_group_frame": [
@@ -506,7 +506,7 @@
      1.7955
     ]
    ],
-   "bytes": 1189142,
+   "bytes": 1286477,
    "cast_shadows": true,
    "colour": [
     0.5,
@@ -517,23 +517,23 @@
    "material": "grey",
    "part": "",
    "transparency": 0.0,
-   "triangles": 13714,
-   "vertices": 16117
+   "triangles": 14806,
+   "vertices": 17313
   },
   "vf1_static_steel.obj": {
    "bbox_group_frame": [
     [
      -0.0702,
-     -1.1538,
-     1.3127
+     -1.183,
+     1.3803
     ],
     [
-     1.0898,
+     0.7208,
      0.7072,
-     1.7879
+     1.7811
     ]
    ],
-   "bytes": 174366,
+   "bytes": 168136,
    "cast_shadows": true,
    "colour": [
     0.7,
@@ -544,8 +544,8 @@
    "material": "steel",
    "part": "",
    "transparency": 0.0,
-   "triangles": 2746,
-   "vertices": 1880
+   "triangles": 2660,
+   "vertices": 1786
   },
   "vf1_static_white_1.obj": {
    "bbox_group_frame": [
@@ -560,19 +560,19 @@
      2.3384
     ]
    ],
-   "bytes": 1880971,
+   "bytes": 1882167,
    "cast_shadows": true,
    "colour": [
-    0.86,
-    0.87,
-    0.87
+    0.83,
+    0.83,
+    0.81
    ],
    "group": "static",
    "material": "white",
    "part": "",
    "transparency": 0.0,
-   "triangles": 21817,
-   "vertices": 25310
+   "triangles": 21819,
+   "vertices": 25382
   },
   "vf1_static_white_2.obj": {
    "bbox_group_frame": [
@@ -587,46 +587,46 @@
      1.822
     ]
    ],
-   "bytes": 1948039,
+   "bytes": 1944694,
    "cast_shadows": true,
    "colour": [
-    0.86,
-    0.87,
-    0.87
+    0.83,
+    0.83,
+    0.81
    ],
    "group": "static",
    "material": "white",
    "part": "",
    "transparency": 0.0,
-   "triangles": 21787,
-   "vertices": 24802
+   "triangles": 21772,
+   "vertices": 24647
   },
   "vf1_static_white_3.obj": {
    "bbox_group_frame": [
     [
-     -1.1236,
-     -0.9869,
-     0.712
+     0.5217,
+     -0.9537,
+     0.7126
     ],
     [
-     0.5324,
-     -0.8018,
-     1.7524
+     0.5321,
+     -0.9524,
+     0.7231
     ]
    ],
-   "bytes": 32019,
+   "bytes": 5250,
    "cast_shadows": true,
    "colour": [
-    0.86,
-    0.87,
-    0.87
+    0.83,
+    0.83,
+    0.81
    ],
    "group": "static",
    "material": "white",
    "part": "",
    "transparency": 0.0,
-   "triangles": 396,
-   "vertices": 432
+   "triangles": 72,
+   "vertices": 76
   },
   "vf1_table_steel.obj": {
    "bbox_group_frame": [

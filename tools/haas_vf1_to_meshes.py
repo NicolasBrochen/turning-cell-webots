@@ -84,11 +84,11 @@ DOOR_SWEEP_STEP_MM = 25.0
 DOOR_COLLISION_MM3 = 2000.0                    # interpenetration (above the CAD-pose baseline) counted as a collision
 
 PALETTE = {
-    "white":  (0.86, 0.87, 0.87),              # Haas sheet metal (enclosure, doors)
+    "white":  (0.83, 0.83, 0.81),              # Haas sheet metal (enclosure, doors): off-white (RAL 9002 type)
     "grey":   (0.50, 0.52, 0.54),              # castings, tool changer, way covers
     "steel":  (0.70, 0.71, 0.73),              # machined parts: table, spindle nose
-    "dark":   (0.22, 0.23, 0.24),              # saddle, head cover, coolant tank, pendant body
-    "black":  (0.05, 0.05, 0.05),              # pads, trims, screen
+    "dark":   (0.22, 0.24, 0.26),              # saddle, head cover, coolant tank, pendant body: anthracite (RAL 7016)
+    "black":  (0.04, 0.04, 0.045),             # pads, trims, screen
     "window": (0.72, 0.82, 0.86),              # door polycarbonate (generated, transparency 0.6)
 }
 TRANSPARENCY = {"window": 0.6}
@@ -129,6 +129,14 @@ RULES = [
 HEAD_COLOURS = [((0.799, 0.165, 0.002), "dark"), ((0.216, 1.0, 0.216), "dark"), ((0.141, 0.141, 0.141), "black"),
                 ((0.474, 0.61, 0.651), "steel"), ((1.0, 1.0, 0.0), "steel"), ((0.521, 0.521, 0.521), "steel")]
 CHANGER_COLOURS = [((0.376, 0.342, 0.296), "dark"), ((0.515, 0.515, 0.515), "grey"), ((1.0, 0.381, 0.136), "grey")]
+# red logo badge on the front panel (machine frame, m): centre x / y / z, size, tilt about x (rad, 1.5708 = vertical, facing -y);
+# texture from tools/make_vf1_logo.py. A stylised badge, not the official artwork.
+LOGO = dict(lx=-0.80, ly=-0.934, lz=1.62, lw=0.26, lh=0.065, lr=1.5708)
+LOGO_NODE = """      Pose {
+        translation %(lx).4f %(ly).4f %(lz).4f
+        rotation 1 0 0 %(lr).5f
+        children [ Shape { appearance PBRAppearance { baseColorMap ImageTexture { url [ "%(rel)s/vf1_logo.png" ] } roughness 0.4 metalness 0 } geometry Plane { size %(lw).3f %(lh).3f } castShadows FALSE } ]
+      }"""
 FILE_NAMES = {}
 
 SPINDLE_DEFL = (3.0, 1.0)                      # spindle: the drawbar is hidden in the nose
@@ -1162,6 +1170,7 @@ PROTO HaasVF1 [
     supervisor IS supervisor
     children [
 %(static)s
+%(logo)s
       %%< if (fields.probeReceiver.value) { >%%
 %(omm)s
       %%< } >%%
@@ -1365,6 +1374,7 @@ PROTO HaasVF1 [
     spo = spn["origin"]
     txt = txt % dict(
         tx=G["table"]["range"][1], ty=G["saddle"]["range"][1], tz=TRAVEL_Z, td=G["door_left"]["range"][1],
+        logo=LOGO_NODE % dict(rel=rel, **LOGO),
         static=body["static"], saddle=body["saddle"], table=body["table"], head=body["head"],
         spindle=body["spindle"],
         sx=s_zero[0], sy=s_zero[1], sz=s_zero[2], tbx=t_rel[0], tby=t_rel[1], tbz=t_rel[2],

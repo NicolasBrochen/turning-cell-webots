@@ -312,9 +312,9 @@ def tessellate(shape, defl, ang, face_colours=None, min_area=0.0, normals=False)
                 u = [p1[j] - p0[j] for j in range(3)]
                 v = [p2[j] - p0[j] for j in range(3)]
                 n = (u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0])
-                for k in ix:
+                for q in ix:                             # not k: k is the face index used for face_colours below
                     for j in range(3):
-                        N[k][j] += n[j]
+                        N[q][j] += n[j]
             N = [_unit(n) for n in N]
             T = [(t, tuple(N[k] for k in ix)) for t, ix in zip(T, I)]
         fc = face_colours[k] if face_colours and k < len(face_colours) else None

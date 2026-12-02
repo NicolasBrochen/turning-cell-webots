@@ -25,8 +25,9 @@ WorldInfo {
   contactProperties [ ContactProperties { material1 "doigt" coulombFriction [ 1.2 ] } ]
 }
 Viewpoint {
-  orientation 0.2457 0.2246 -0.9429 1.6728
-  position 0.35 -6.9 4.6
+  orientation -0.1981 0.1981 0.9600 1.6116
+  position 0.2 -4.9 3.4
+  fieldOfView 1.1
   near 0.05
 }
 TexturedBackground { texture "factory" skybox FALSE skyColor [ 0.2 0.21 0.23 ] luminosity 0.9 }

@@ -1,0 +1,13 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-19022024-017134";"";
+"REFERENCE";"649.240.05";"";
+"rs_stock_number";"2181969";"";
+"TraceParts.PartTitle";"Werma KombiSIGN 71 Series Red/Green/Yellow Signal Tower, 3 Lights, 24 V, Tube-mounted";"";
+"url";"https://uk.rs-online.com/web/p/products/2181969//?cm_mmc=aff-_-uk-_-traceparts-_-2181969";"";
+"SUPPLIER_NAME";"RS Components";"";
+"SUPPLIER";"Werma";"";
+"DESIGN";"Werma KombiSIGN 71 Series Red/Green/Yellow Signal Tower, 3 Lights, 24 V, Tube-mounted";"";
+"TraceParts.InstanceId";"90-19022024-0171342N3XX9WWY2MK673V115V3T3RA";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.2";"";

@@ -1,0 +1,957 @@
+{
+ "arm": "UR30",
+ "source": "UR30.step",
+ "notice": "© 2023 Universal Robots A/S. Use hereof is subject to Universal Robots A/S' Terms and Conditions for Use of Graphical Documentation.",
+ "terms": "universal-robots.com_legal_terms_and_conditions_for_use_of_graphical_documentation.txt",
+ "frame": "Webots base frame = UR Base frame (DH base_link rotated by pi about z), z up, metres; STEP mm -> x_w = x_s, y_w = -z_s, z_w = y_s; each OBJ is expressed in its segment Solid frame (UR10e PROTO layout)",
+ "dh": {
+  "d1": 0.2363,
+  "a2": -0.637,
+  "a3": -0.5037,
+  "d4": 0.201,
+  "d5": 0.1593,
+  "d6": 0.1543
+ },
+ "dh_alpha": [
+  1.5707963267948966,
+  0,
+  0,
+  1.5707963267948966,
+  -1.5707963267948966,
+  0
+ ],
+ "step_pose_deg": [
+  111.0,
+  164.0,
+  165.2813,
+  108.0,
+  -8.0,
+  -47.1945
+ ],
+ "pin_angle": -0.823699,
+ "step_pose_note": "q1..q5 fitted on the joint housings of the STEP (least squares), q6 from the flange dowel pin (UR20 STEP = q6 0 by assumption); UR20 q1 = 0 by assumption (Webots base frame choice)",
+ "step_vs_dh": {
+  "axes": [
+   {
+    "joint": "shoulder_pan_joint",
+    "angle_mrad": 0.0,
+    "offset_mm": 0.0,
+    "housing_radius_mm": [
+     122.5,
+     90.0
+    ]
+   },
+   {
+    "joint": "shoulder_lift_joint",
+    "angle_mrad": 0.0,
+    "offset_mm": 0.0,
+    "housing_radius_mm": [
+     90.0,
+     90.0
+    ]
+   },
+   {
+    "joint": "elbow_joint",
+    "angle_mrad": 0.0,
+    "offset_mm": 0.0,
+    "housing_radius_mm": [
+     75.0,
+     75.0
+    ]
+   },
+   {
+    "joint": "wrist_1_joint",
+    "angle_mrad": 0.0,
+    "offset_mm": 0.0,
+    "housing_radius_mm": [
+     50.0,
+     50.0
+    ]
+   },
+   {
+    "joint": "wrist_2_joint",
+    "angle_mrad": 0.0,
+    "offset_mm": 0.0,
+    "housing_radius_mm": [
+     50.0,
+     50.0
+    ]
+   },
+   {
+    "joint": "wrist_3_joint",
+    "angle_mrad": 0.0,
+    "offset_mm": 0.0,
+    "housing_radius_mm": [
+     50.0,
+     50.0
+    ]
+   }
+  ],
+  "flange_centre_mm": 0.0,
+  "fit_cost": 2.0698380192432097e-27
+ },
+ "measured_on_step_m": {
+  "d1": 0.2363,
+  "L2_axis2_to_axis3": 0.637,
+  "L3_axis3_to_axis4": 0.5037,
+  "d5_axis4_to_axis6": "n/a (q5 != 0 in the STEP)",
+  "d6_axis5_to_flange": 0.1543
+ },
+ "chain_vs_dh_max_error": 7.771561172376096e-16,
+ "toolslot_in_dh_flange_frame": [
+  [
+   1.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   -1.0
+  ],
+  [
+   0.0,
+   1.0,
+   0.0
+  ]
+ ],
+ "limits": {
+  "position_rad": [
+   -6.283185307179586,
+   6.283185307179586
+  ],
+  "velocity_rad_s": [
+   2.094395,
+   2.094395,
+   2.617994,
+   3.665191,
+   3.665191,
+   3.665191
+  ],
+  "torque_Nm": [
+   738.0,
+   738.0,
+   433.0,
+   107.0,
+   107.0,
+   107.0
+  ],
+  "source": "datasheet (ranges, speeds); UR ROS2 description joint_limits.yaml (torques)"
+ },
+ "physics": {
+  "base": {
+   "mass": 4.0,
+   "com": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "inertia": null
+  },
+  "shoulder": {
+   "mass": 16.343,
+   "com": [
+    0.0001,
+    0.0069,
+    -0.06
+   ],
+   "inertia_source_not_used": [
+    0.03351,
+    0.021,
+    0.03374,
+    1e-05,
+    -2e-05,
+    0.00374
+   ],
+   "inertia_valid": true
+  },
+  "upper_arm": {
+   "mass": 28.542,
+   "com": [
+    0.0,
+    0.2103,
+    0.2476
+   ],
+   "inertia_source_not_used": [
+    0.47558,
+    0.47635,
+    0.02796,
+    -3e-05,
+    -0.0001,
+    0.0072
+   ],
+   "inertia_valid": true
+  },
+  "forearm": {
+   "mass": 7.156,
+   "com": [
+    0.0,
+    0.0629,
+    0.278
+   ],
+   "inertia_source_not_used": [
+    0.1206,
+    0.11714,
+    0.01091,
+    -1e-05,
+    6e-05,
+    -0.01012
+   ],
+   "inertia_valid": true
+  },
+  "wrist_1": {
+   "mass": 3.054,
+   "com": [
+    0.0,
+    0.1962,
+    0.0353
+   ],
+   "inertia_source_not_used": [
+    0.00609,
+    0.00245,
+    0.00579,
+    -1e-05,
+    -0.0,
+    0.00083
+   ],
+   "inertia_valid": true
+  },
+  "wrist_2": {
+   "mass": 3.126,
+   "com": [
+    -0.0,
+    0.0341,
+    0.1547
+   ],
+   "inertia_source_not_used": [
+    0.00389,
+    0.00363,
+    0.00219,
+    0.0,
+    -1e-05,
+    0.00045
+   ],
+   "inertia_valid": true
+  },
+  "wrist_3": {
+   "mass": 0.926,
+   "com": [
+    0.0,
+    0.125,
+    0.0
+   ],
+   "inertia_source_not_used": [
+    0.00117,
+    0.00084,
+    0.00118,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inertia_valid": true
+  }
+ },
+ "physics_source": "Universal_Robots_ROS2_Description physical_parameters.yaml (UR dynamic model): masses and centres of mass (URDF link frames, ur_macro.xacro <inertial>) transformed into the Solid frames; inertia tensors of the source NOT used (Webots computes them from the boundingObject and the mass): the UR30 tensors of the source are a copy of the UR16e ones (identical but one ixy sign), and the UR20 upper-arm values look taken about the joint, not the centre of mass (29.6 kg x (0.339^2 + 0.210^2) = 4.71 ~ iyy 4.666)",
+ "datasheet": {
+  "reach": 1.3,
+  "footprint": 0.245,
+  "weight": 63.5,
+  "payload": 30.0
+ },
+ "dims": {
+  "base_diameter": 0.245,
+  "reach_dh": 1.1583,
+  "reach_a2_a3_d6": 1.295,
+  "flange_at_zero": [
+   1.1407,
+   0.3553,
+   0.077
+  ]
+ },
+ "tessellation": {
+  "deflection": 0.5,
+  "angle": 0.6,
+  "min_area": 4.0
+ },
+ "segments": {
+  "base": {
+   "files": [
+    "ur30_base_body.obj",
+    "ur30_base_connector.obj",
+    "ur30_base_seal.obj"
+   ],
+   "parts": [
+    "1005866",
+    "C-2003903"
+   ],
+   "bbox": [
+    [
+     -0.1225,
+     -0.3226,
+     -0.0067
+    ],
+    [
+     0.1225,
+     0.1225,
+     0.1074
+    ]
+   ],
+   "bounding_cylinders": [
+    {
+     "centre": [
+      -0.0,
+      -0.0,
+      0.0537
+     ],
+     "dir": [
+      0.0,
+      -0.0,
+      1.0
+     ],
+     "radius": 0.1225,
+     "height": 0.1074
+    }
+   ]
+  },
+  "shoulder": {
+   "files": [
+    "ur30_shoulder_body.obj"
+   ],
+   "parts": [
+    "C-2003904"
+   ],
+   "bbox": [
+    [
+     -0.0907,
+     -0.09,
+     -0.1289
+    ],
+    [
+     0.0907,
+     0.134,
+     0.0969
+    ]
+   ],
+   "bounding_cylinders": [
+    {
+     "centre": [
+      -0.0,
+      -0.0,
+      -0.01598
+     ],
+     "dir": [
+      -0.0,
+      -0.0,
+      1.0
+     ],
+     "radius": 0.09,
+     "height": 0.2258
+    },
+    {
+     "centre": [
+      -0.0,
+      0.02204,
+      0.0
+     ],
+     "dir": [
+      -0.0,
+      -1.0,
+      0.0
+     ],
+     "radius": 0.09,
+     "height": 0.2239
+    }
+   ]
+  },
+  "upper_arm": {
+   "files": [
+    "ur30_upper_arm_body.obj",
+    "ur30_upper_arm_cap.obj",
+    "ur30_upper_arm_seal.obj",
+    "ur30_upper_arm_tube.obj"
+   ],
+   "parts": [
+    "704-251-01_filled",
+    "C-2007307"
+   ],
+   "bbox": [
+    [
+     -0.09,
+     0.134,
+     -0.093
+    ],
+    [
+     0.09,
+     0.357,
+     0.7146
+    ]
+   ],
+   "bounding_cylinders": [
+    {
+     "centre": [
+      0.0,
+      0.2629,
+      0.31079
+     ],
+     "dir": [
+      0.0,
+      -0.0,
+      -1.0
+     ],
+     "radius": 0.09,
+     "height": 0.8076
+    },
+    {
+     "centre": [
+      0.0,
+      0.2455,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "radius": 0.09,
+     "height": 0.223
+    },
+    {
+     "centre": [
+      0.0,
+      0.24605,
+      0.637
+     ],
+     "dir": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "radius": 0.075,
+     "height": 0.1907
+    }
+   ]
+  },
+  "forearm": {
+   "files": [
+    "ur30_forearm_body.obj",
+    "ur30_forearm_cap.obj",
+    "ur30_forearm_seal.obj",
+    "ur30_forearm_tube.obj"
+   ],
+   "parts": [
+    "704-250-01_filled",
+    "C-2007308"
+   ],
+   "bbox": [
+    [
+     -0.0754,
+     -0.0353,
+     -0.0776
+    ],
+    [
+     0.0754,
+     0.1507,
+     0.5557
+    ]
+   ],
+   "bounding_cylinders": [
+    {
+     "centre": [
+      -0.0,
+      0.0432,
+      0.23903
+     ],
+     "dir": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "radius": 0.075,
+     "height": 0.6333
+    },
+    {
+     "centre": [
+      -0.0,
+      0.0577,
+      -0.0
+     ],
+     "dir": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "radius": 0.075,
+     "height": 0.186
+    },
+    {
+     "centre": [
+      0.0,
+      0.0576,
+      0.5037
+     ],
+     "dir": [
+      -0.0,
+      -1.0,
+      0.0
+     ],
+     "radius": 0.05,
+     "height": 0.134
+    }
+   ]
+  },
+  "wrist_1": {
+   "files": [
+    "ur30_wrist_1_body.obj"
+   ],
+   "parts": [
+    "C-2003907"
+   ],
+   "bbox": [
+    [
+     -0.05,
+     0.1246,
+     -0.0526
+    ],
+    [
+     0.05,
+     0.253,
+     0.0829
+    ]
+   ],
+   "bounding_cylinders": [
+    {
+     "centre": [
+      -0.0,
+      0.201,
+      0.01515
+     ],
+     "dir": [
+      0.0,
+      -0.0,
+      -1.0
+     ],
+     "radius": 0.05,
+     "height": 0.1355
+    },
+    {
+     "centre": [
+      -0.0,
+      0.18878,
+      -0.0
+     ],
+     "dir": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "radius": 0.05,
+     "height": 0.1284
+    }
+   ]
+  },
+  "wrist_2": {
+   "files": [
+    "ur30_wrist_2_body.obj"
+   ],
+   "parts": [
+    "C-2003908"
+   ],
+   "bbox": [
+    [
+     -0.0503,
+     -0.0537,
+     0.0829
+    ],
+    [
+     0.0503,
+     0.0982,
+     0.2093
+    ]
+   ],
+   "bounding_cylinders": [
+    {
+     "centre": [
+      0.0,
+      0.02225,
+      0.1593
+     ],
+     "dir": [
+      -0.0,
+      -1.0,
+      0.0
+     ],
+     "radius": 0.05,
+     "height": 0.1519
+    },
+    {
+     "centre": [
+      0.0,
+      -0.0,
+      0.14602
+     ],
+     "dir": [
+      -0.0,
+      -0.0,
+      -1.0
+     ],
+     "radius": 0.05,
+     "height": 0.1262
+    }
+   ]
+  },
+  "wrist_3": {
+   "files": [
+    "ur30_wrist_3_flange.obj"
+   ],
+   "parts": [
+    "C-2007588"
+   ],
+   "bbox": [
+    [
+     -0.05,
+     0.0982,
+     -0.05
+    ],
+    [
+     0.05,
+     0.1543,
+     0.0555
+    ]
+   ],
+   "bounding_cylinders": [
+    {
+     "centre": [
+      0.0,
+      0.12625,
+      -0.0
+     ],
+     "dir": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "radius": 0.05,
+     "height": 0.0561
+    }
+   ]
+  }
+ },
+ "files": {
+  "ur30_base_body.obj": {
+   "segment": "base",
+   "material": "body",
+   "appearance": "base",
+   "triangles": 8382,
+   "vertices": 6998,
+   "bbox": [
+    [
+     -0.1225,
+     -0.2466,
+     0.0
+    ],
+    [
+     0.1225,
+     0.1225,
+     0.1074
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 618739
+  },
+  "ur30_base_connector.obj": {
+   "segment": "base",
+   "material": "connector",
+   "appearance": "connector",
+   "triangles": 8199,
+   "vertices": 7688,
+   "bbox": [
+    [
+     -0.0141,
+     -0.3226,
+     -0.0067
+    ],
+    [
+     0.0141,
+     -0.2466,
+     0.0221
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 641820
+  },
+  "ur30_base_seal.obj": {
+   "segment": "base",
+   "material": "seal",
+   "appearance": "seal",
+   "triangles": 145,
+   "vertices": 149,
+   "bbox": [
+    [
+     -0.1225,
+     -0.1225,
+     0.0
+    ],
+    [
+     0.1225,
+     0.1225,
+     0.0179
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 11008
+  },
+  "ur30_shoulder_body.obj": {
+   "segment": "shoulder",
+   "material": "body",
+   "appearance": "body",
+   "triangles": 4876,
+   "vertices": 3426,
+   "bbox": [
+    [
+     -0.0907,
+     -0.09,
+     -0.1289
+    ],
+    [
+     0.0907,
+     0.134,
+     0.0969
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 335366
+  },
+  "ur30_upper_arm_body.obj": {
+   "segment": "upper_arm",
+   "material": "body",
+   "appearance": "body",
+   "triangles": 5115,
+   "vertices": 3598,
+   "bbox": [
+    [
+     -0.09,
+     0.134,
+     -0.093
+    ],
+    [
+     0.09,
+     0.3538,
+     0.7146
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 339489
+  },
+  "ur30_upper_arm_cap.obj": {
+   "segment": "upper_arm",
+   "material": "cap",
+   "appearance": "cap",
+   "triangles": 2307,
+   "vertices": 1799,
+   "bbox": [
+    [
+     -0.0638,
+     0.2403,
+     -0.093
+    ],
+    [
+     0.0639,
+     0.357,
+     0.7146
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 164271
+  },
+  "ur30_upper_arm_seal.obj": {
+   "segment": "upper_arm",
+   "material": "seal",
+   "appearance": "seal",
+   "triangles": 866,
+   "vertices": 906,
+   "bbox": [
+    [
+     -0.09,
+     0.1729,
+     0.1062
+    ],
+    [
+     0.09,
+     0.3529,
+     0.5477
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 66220
+  },
+  "ur30_upper_arm_tube.obj": {
+   "segment": "upper_arm",
+   "material": "tube",
+   "appearance": "tube",
+   "triangles": 7964,
+   "vertices": 5016,
+   "bbox": [
+    [
+     -0.09,
+     0.1729,
+     0.112
+    ],
+    [
+     0.09,
+     0.3529,
+     0.5485
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 522350
+  },
+  "ur30_forearm_body.obj": {
+   "segment": "forearm",
+   "material": "body",
+   "appearance": "body",
+   "triangles": 3987,
+   "vertices": 3090,
+   "bbox": [
+    [
+     -0.0754,
+     -0.0326,
+     -0.0776
+    ],
+    [
+     0.0754,
+     0.1507,
+     0.5557
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 273731
+  },
+  "ur30_forearm_cap.obj": {
+   "segment": "forearm",
+   "material": "cap",
+   "appearance": "cap",
+   "triangles": 1840,
+   "vertices": 1494,
+   "bbox": [
+    [
+     -0.0533,
+     -0.0353,
+     -0.0776
+    ],
+    [
+     0.0533,
+     0.0621,
+     0.5557
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 135154
+  },
+  "ur30_forearm_seal.obj": {
+   "segment": "forearm",
+   "material": "seal",
+   "appearance": "seal",
+   "triangles": 476,
+   "vertices": 500,
+   "bbox": [
+    [
+     -0.075,
+     -0.0318,
+     0.0885
+    ],
+    [
+     0.075,
+     0.1182,
+     0.4424
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 36283
+  },
+  "ur30_forearm_tube.obj": {
+   "segment": "forearm",
+   "material": "tube",
+   "appearance": "tube",
+   "triangles": 3453,
+   "vertices": 1961,
+   "bbox": [
+    [
+     -0.075,
+     -0.0318,
+     0.0891
+    ],
+    [
+     0.075,
+     0.1182,
+     0.4426
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 209787
+  },
+  "ur30_wrist_1_body.obj": {
+   "segment": "wrist_1",
+   "material": "body",
+   "appearance": "body",
+   "triangles": 3066,
+   "vertices": 2434,
+   "bbox": [
+    [
+     -0.05,
+     0.1246,
+     -0.0526
+    ],
+    [
+     0.05,
+     0.253,
+     0.0829
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 218127
+  },
+  "ur30_wrist_2_body.obj": {
+   "segment": "wrist_2",
+   "material": "body",
+   "appearance": "body",
+   "triangles": 4230,
+   "vertices": 3325,
+   "bbox": [
+    [
+     -0.0503,
+     -0.0537,
+     0.0829
+    ],
+    [
+     0.0503,
+     0.0982,
+     0.2093
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 299536
+  },
+  "ur30_wrist_3_flange.obj": {
+   "segment": "wrist_3",
+   "material": "flange",
+   "appearance": "flange",
+   "triangles": 3795,
+   "vertices": 3928,
+   "bbox": [
+    [
+     -0.05,
+     0.0982,
+     -0.05
+    ],
+    [
+     0.05,
+     0.1543,
+     0.0555
+    ]
+   ],
+   "cast_shadows": true,
+   "bytes": 304049
+  }
+ },
+ "total_triangles": 58701
+}

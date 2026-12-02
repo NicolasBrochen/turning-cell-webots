@@ -1,0 +1,390 @@
+{
+ "budget": 15000,
+ "cad_colours": {
+  "(0.376, 0.418, 0.44)": {
+   "faces": 45,
+   "triangles": 705
+  },
+  "(0.745, 0.738, 0.708)": {
+   "faces": 1926,
+   "triangles": 38742
+  },
+  "None": {
+   "faces": 2330,
+   "triangles": 20843
+  }
+ },
+ "decimation": {
+  "base": {
+   "after": 1500,
+   "before": 2526,
+   "method": "quadric decimation to <= 1500"
+  },
+  "cap": {
+   "after": 938,
+   "before": 938,
+   "method": "as tessellated"
+  },
+  "foot": {
+   "after": 2799,
+   "before": 3311,
+   "method": "quadric decimation to <= 2800"
+  },
+  "lens_green": {
+   "after": 144,
+   "before": 144,
+   "method": "analytic cylinder"
+  },
+  "lens_red": {
+   "after": 144,
+   "before": 144,
+   "method": "analytic cylinder"
+  },
+  "lens_yellow": {
+   "after": 144,
+   "before": 144,
+   "method": "analytic cylinder"
+  },
+  "rings": {
+   "after": 6999,
+   "before": 14302,
+   "method": "quadric decimation to <= 7000"
+  },
+  "tube": {
+   "after": 475,
+   "before": 475,
+   "method": "as tessellated"
+  }
+ },
+ "dropped": {
+  "cap_lettering": {
+   "faces": 238,
+   "triangles": 1459
+  },
+  "knurl_teeth": {
+   "faces": 1800,
+   "replaced_by_cylinder_radius_mm": 34.921,
+   "triangles": 10428
+  },
+  "lens_lettering": {
+   "faces": 2156,
+   "triangles": 20386
+  }
+ },
+ "files": {
+  "wks_base.obj": {
+   "bbox_m": [
+    [
+     -0.03445,
+     -0.03431,
+     0.0865
+    ],
+    [
+     0.0344,
+     0.03445,
+     0.11338
+    ]
+   ],
+   "bytes": 145566,
+   "cast_shadows": true,
+   "colour": [
+    0.14,
+    0.15,
+    0.16
+   ],
+   "light_field": null,
+   "material": "housing",
+   "metalness": 0.1,
+   "part": "base",
+   "roughness": 0.5,
+   "transparency": 0.0,
+   "triangles": 1500,
+   "vertices": 1932
+  },
+  "wks_cap.obj": {
+   "bbox_m": [
+    [
+     -0.03495,
+     -0.03498,
+     0.28256
+    ],
+    [
+     0.03493,
+     0.03498,
+     0.29856
+    ]
+   ],
+   "bytes": 56730,
+   "cast_shadows": true,
+   "colour": [
+    0.14,
+    0.15,
+    0.16
+   ],
+   "light_field": null,
+   "material": "housing",
+   "metalness": 0.1,
+   "part": "cap",
+   "roughness": 0.5,
+   "transparency": 0.0,
+   "triangles": 938,
+   "vertices": 617
+  },
+  "wks_foot.obj": {
+   "bbox_m": [
+    [
+     -0.03503,
+     -0.035,
+     0.0
+    ],
+    [
+     0.03503,
+     0.03501,
+     0.01433
+    ]
+   ],
+   "bytes": 228830,
+   "cast_shadows": true,
+   "colour": [
+    0.14,
+    0.15,
+    0.16
+   ],
+   "light_field": null,
+   "material": "housing",
+   "metalness": 0.1,
+   "part": "foot",
+   "roughness": 0.5,
+   "transparency": 0.0,
+   "triangles": 2799,
+   "vertices": 2884
+  },
+  "wks_lens_green.obj": {
+   "bbox_m": [
+    [
+     -0.0331,
+     -0.0331,
+     0.12589
+    ],
+    [
+     0.0331,
+     0.0331,
+     0.16739
+    ]
+   ],
+   "bytes": 10547,
+   "cast_shadows": false,
+   "colour": [
+    0.05,
+    0.5,
+    0.1
+   ],
+   "light_field": "greenLight",
+   "material": "green",
+   "metalness": 0.0,
+   "part": "lens_green",
+   "roughness": 0.15,
+   "transparency": 0.25,
+   "triangles": 144,
+   "vertices": 144
+  },
+  "wks_lens_red.obj": {
+   "bbox_m": [
+    [
+     -0.0331,
+     -0.0331,
+     0.23867
+    ],
+    [
+     0.0331,
+     0.0331,
+     0.28017
+    ]
+   ],
+   "bytes": 10543,
+   "cast_shadows": false,
+   "colour": [
+    0.62,
+    0.04,
+    0.04
+   ],
+   "light_field": "redLight",
+   "material": "red",
+   "metalness": 0.0,
+   "part": "lens_red",
+   "roughness": 0.15,
+   "transparency": 0.25,
+   "triangles": 144,
+   "vertices": 144
+  },
+  "wks_lens_yellow.obj": {
+   "bbox_m": [
+    [
+     -0.0331,
+     -0.0331,
+     0.18228
+    ],
+    [
+     0.0331,
+     0.0331,
+     0.22378
+    ]
+   ],
+   "bytes": 10549,
+   "cast_shadows": false,
+   "colour": [
+    0.85,
+    0.58,
+    0.04
+   ],
+   "light_field": "orangeLight",
+   "material": "yellow",
+   "metalness": 0.0,
+   "part": "lens_yellow",
+   "roughness": 0.15,
+   "transparency": 0.25,
+   "triangles": 144,
+   "vertices": 144
+  },
+  "wks_rings.obj": {
+   "bbox_m": [
+    [
+     -0.03507,
+     -0.03507,
+     0.11338
+    ],
+    [
+     0.03507,
+     0.03507,
+     0.28256
+    ]
+   ],
+   "bytes": 606198,
+   "cast_shadows": true,
+   "colour": [
+    0.14,
+    0.15,
+    0.16
+   ],
+   "light_field": null,
+   "material": "housing",
+   "metalness": 0.1,
+   "part": "rings",
+   "roughness": 0.5,
+   "transparency": 0.0,
+   "triangles": 6999,
+   "vertices": 8116
+  },
+  "wks_tube.obj": {
+   "bbox_m": [
+    [
+     -0.01593,
+     -0.01604,
+     0.01433
+    ],
+    [
+     0.01604,
+     0.01604,
+     0.0865
+    ]
+   ],
+   "bytes": 26185,
+   "cast_shadows": true,
+   "colour": [
+    0.66,
+    0.67,
+    0.69
+   ],
+   "light_field": null,
+   "material": "steel",
+   "metalness": 0.85,
+   "part": "tube",
+   "roughness": 0.35,
+   "transparency": 0.0,
+   "triangles": 475,
+   "vertices": 264
+  }
+ },
+ "frame": "origin at the centre of the mounting foot (bottom plane), z up (tower axis); x = x_s - 0.000, y = y_s - 0.000, z = z_s - 0.000 (STEP mm), then mm -> m; winding kept",
+ "key_positions": {
+  "cad_tessellation_bbox_mm": {
+   "max": [
+    35.066,
+    35.066,
+    298.656
+   ],
+   "min": [
+    -35.066,
+    -35.066,
+    0.0
+   ],
+   "size": [
+    70.133,
+    70.133,
+    298.656
+   ]
+  },
+  "datasheet": "Werma KombiSIGN 71 tube-mounted: about 70 mm diameter (3 elements + base + cap)",
+  "lens_pitch_mm": 56.389,
+  "max_m": [
+   0.03507,
+   0.03507,
+   0.29856
+  ],
+  "max_radius_m": 0.03525,
+  "min_m": [
+   -0.03507,
+   -0.03507,
+   -0.0
+  ],
+  "overall_height_m": 0.29856,
+  "size_mm": [
+   70.13,
+   70.13,
+   298.56
+  ]
+ },
+ "lenses": [
+  {
+   "field": "greenLight",
+   "mesh": "wks_lens_green.obj",
+   "radius_m": 0.0331,
+   "z_centre_m": 0.14664,
+   "z_max_m": 0.16739,
+   "z_min_m": 0.12589
+  },
+  {
+   "field": "orangeLight",
+   "mesh": "wks_lens_yellow.obj",
+   "radius_m": 0.0331,
+   "z_centre_m": 0.20303,
+   "z_max_m": 0.22378,
+   "z_min_m": 0.18228
+  },
+  {
+   "field": "redLight",
+   "mesh": "wks_lens_red.obj",
+   "radius_m": 0.0331,
+   "z_centre_m": 0.25942,
+   "z_max_m": 0.28017,
+   "z_min_m": 0.23867
+  }
+ ],
+ "notice": "Manufacturer CAD model (Werma KombiSIGN 71, 649.240.05 / RS 2181969; TraceParts / RS Components export): do not redistribute the derived meshes publicly without the user's agreement.",
+ "source": "2181969.stp",
+ "tessellation": {
+  "angle_rad": 0.5,
+  "crease_deg": 35.0,
+  "deflection_mm": 0.3,
+  "lens_segments": 72
+ },
+ "top_plane_letter_holes_filled": 19,
+ "total_triangles": 13143,
+ "zone_limits_mm": {
+  "base_top": 113.3,
+  "cap_bottom": 282.547,
+  "foot_top": 15.0,
+  "smallest_centroid_margin_to_a_limit": 0.009,
+  "tube_top": 86.4
+ }
+}

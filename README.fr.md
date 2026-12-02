@@ -209,3 +209,13 @@ d'origine non inclus ; VF-1 est une marque de Haas Automation, Inc.).
 Modèles CAO SCHUNK KSP3-F 100-AS-PM (ID 1433684) et KSP3-F 160 (ID 1409350) : données CAO CADENAS GmbH, composant
 SCHUNK SE & Co. KG, licence CC BY-ND 4.0 (`protos/meshes/schunk_ksp3/` : géométrie convertie en OBJ, sans modification).
 Renishaw OMP40-2 / OTS : formes simplifiées dessinées pour ce projet d'après les cotes publiques, pas la CAO du fabricant.
+
+Bras Universal Robots UR, coffret de commande et pendant, axe linéaire Rollon CTU, scrutateur laser de sécurité SICK
+microScan3 Core I/O (MICS3-AAAZ..AZ1P..), armoire Rittal TS 8 8806.500, colonne lumineuse Werma KombiSIGN 71 (649.240.05)
+et bac Euro 600 x 400 x 220 : maillages convertis depuis les modèles STEP téléchargeables des fabricants
+(re-tessellation, décimation, changement de repère ; originaux non inclus). Les conditions d'utilisation UR, celles de
+CADENAS (Rittal TS 8, CC BY-ND 4.0) et la fiche TraceParts (Werma) sont copiées à côté des maillages dans
+`protos/meshes/`. Le solide du bac Euro s'appelle « Rako Box 600x400x220 » dans son fichier STEP ; le fabricant n'est pas
+confirmé. Le badge rouge de la façade de la VF-1 est un dessin stylisé généré par `tools/make_vf1_logo.py`, pas le logo
+officiel. Toutes les marques appartiennent à leurs propriétaires ; projet étudiant indépendant, sans lien avec eux ni
+approbation ; retrait sur demande.

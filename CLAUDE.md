@@ -39,7 +39,8 @@ Contexte partagé, lu par la session principale et par tous les agents de `.clau
   - hors ligne : 0 paire en collision et 0 erreur d'IK ;
   - dans Webots : 0 collision dans `sim_check`, toutes les prises validées ;
   - marges minimales signalées dans le rapport.
-- **CAO volumineuse :** non versionnée (`cad/*.zip`, `cad/haas_st20/`).
+- **CAO volumineuse :** non versionnée. Les fichiers CAO de tous les projets sont dans le dossier partagé `~/CAD` (un sous-dossier par fabricant, index dans `~/CAD/README.md`) ; `cad/` du projet n'en contient que des liens symboliques (`haas_st20`, `sick_microscan3`, `rittal_ts8`, `werma_kombisign71`, `euro_box`), plus le STEP SCHUNK EGK 40 qui est versionné.
+- **CAO des équipements de la cellule mixte :** scrutateur SICK microScan3, armoire Rittal TS 8 (STEP sous licence CC BY-ND 4.0 + conditions CADENAS), colonne Werma KombiSIGN 71 (export TraceParts / RS Components), bac Euro 600x400x220. Les maillages dérivés (`protos/meshes/sick_microscan3|rittal_ts8|werma_kombisign71|euro_box`) ont été poussés dans le dépôt public avec l'accord explicite de l'utilisateur (2026-12-02) ; ils ne sont pas dans `build_site.sh` (pas dans le site). Garder les fichiers de conditions d'utilisation à côté des maillages et les crédits des README.
 - **Licence Haas :** les maillages dérivés du modèle Haas ST-20 sont soumis aux droits de Haas Automation. Ne rien pousser qui les contienne sans accord explicite de l'utilisateur.
 - **Git :** pas de commit ni de push sans demande de l'utilisateur. Les messages de commit se terminent par `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 - **Vie privée :** ne jamais mettre l'adresse e-mail de l'utilisateur dans une requête externe.

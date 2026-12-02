@@ -1,0 +1,540 @@
+{
+ "base": {
+  "base_face_bbox_step_mm": [
+   [
+    -53.81,
+    -95.01,
+    -53.81
+   ],
+   [
+    53.81,
+    -95.01,
+    53.81
+   ]
+  ],
+  "centre_step_mm": [
+   0.0,
+   0.0
+  ],
+  "y_base_step_mm": -95.011
+ },
+ "cad_colours": {
+  "(0.01, 0.009, 0.01)": {
+   "faces": 35,
+   "material": {
+    "dark": 35
+   },
+   "triangles": 623
+  },
+  "(0.014, 0.014, 0.018)": {
+   "faces": 284,
+   "material": {
+    "dark": 282,
+    "window": 2
+   },
+   "triangles": 7262
+  },
+  "(0.019, 0.153, 0.044)": {
+   "faces": 1,
+   "material": {
+    "green": 1
+   },
+   "triangles": 4
+  },
+  "(0.065, 0.07, 0.084)": {
+   "faces": 7,
+   "material": {
+    "grey": 7
+   },
+   "triangles": 366
+  },
+  "(0.074, 0.074, 0.107)": {
+   "faces": 1,
+   "material": {
+    "grey": 1
+   },
+   "triangles": 182
+  },
+  "(0.283, 0.279, 0.25)": {
+   "faces": 560,
+   "material": {
+    "grey": 560
+   },
+   "triangles": 2706
+  },
+  "(0.287, 0.314, 0.319)": {
+   "faces": 68,
+   "material": {
+    "grey": 68
+   },
+   "triangles": 2592
+  },
+  "(0.319, 0.319, 0.332)": {
+   "faces": 68,
+   "material": {
+    "grey": 68
+   },
+   "triangles": 2632
+  },
+  "(0.497, 0.067, 0.019)": {
+   "faces": 1,
+   "material": {
+    "red": 1
+   },
+   "triangles": 10
+  },
+  "(0.871, 0.509, 0.0)": {
+   "faces": 38,
+   "material": {
+    "base": 38
+   },
+   "triangles": 1315
+  },
+  "(0.913, 0.913, 0.956)": {
+   "faces": 79,
+   "material": {
+    "light": 79
+   },
+   "triangles": 2829
+  },
+  "(0.939, 0.947, 0.965)": {
+   "faces": 43,
+   "material": {
+    "light": 43
+   },
+   "triangles": 696
+  },
+  "None": {
+   "faces": 39,
+   "material": {
+    "dark": 39
+   },
+   "triangles": 1789
+  }
+ },
+ "decimation": {
+  "after": 23006,
+  "before": 23006,
+  "budget": 30000
+ },
+ "dropped": {
+  "cable": {
+   "faces": 103,
+   "triangles": 5341
+  },
+  "cable_threshold_x_step_mm": -57.0,
+  "head_core_r_mm": 47.0,
+  "hidden_in_head": {
+   "faces": 8,
+   "triangles": 131
+  },
+  "no_triangles": 0,
+  "reason": {
+   "cable": "faces reaching x_s < -57 mm: ribbon cable + connector beyond the rear wall",
+   "hidden_in_head": "faces entirely inside the head cylinder (behind the optical window)",
+   "viewing_slit": "scan-field clearance volumes, up to 9 m wide: not hardware"
+  },
+  "tiny_shell_threshold_mm": 2.0,
+  "viewing_slit_shells": 6
+ },
+ "files": {
+  "sms3_base.obj": {
+   "bbox": [
+    [
+     -0.0542,
+     -0.054,
+     0.0
+    ],
+    [
+     0.0542,
+     0.0542,
+     0.025
+    ]
+   ],
+   "bytes": 90064,
+   "cast_shadows": true,
+   "colour": [
+    0.87,
+    0.51,
+    0.0
+   ],
+   "material": "base",
+   "metalness": 0.0,
+   "roughness": 0.5,
+   "triangles": 1315,
+   "vertices": 1193
+  },
+  "sms3_dark.obj": {
+   "bbox": [
+    [
+     -0.0551,
+     -0.055,
+     0.025
+    ],
+    [
+     0.0551,
+     0.056,
+     0.1348
+    ]
+   ],
+   "bytes": 708565,
+   "cast_shadows": true,
+   "colour": [
+    0.07,
+    0.07,
+    0.075
+   ],
+   "material": "dark",
+   "metalness": 0.0,
+   "roughness": 0.55,
+   "triangles": 8867,
+   "vertices": 8312
+  },
+  "sms3_green.obj": {
+   "bbox": [
+    [
+     -0.0297,
+     -0.0463,
+     0.0437
+    ],
+    [
+     -0.026,
+     -0.0434,
+     0.0473
+    ]
+   ],
+   "bytes": 557,
+   "cast_shadows": true,
+   "colour": [
+    0.04,
+    0.4,
+    0.1
+   ],
+   "material": "green",
+   "metalness": 0.0,
+   "roughness": 0.4,
+   "triangles": 4,
+   "vertices": 6
+  },
+  "sms3_grey.obj": {
+   "bbox": [
+    [
+     -0.0518,
+     -0.0549,
+     0.0037
+    ],
+    [
+     0.0518,
+     0.0518,
+     0.1349
+    ]
+   ],
+   "bytes": 749996,
+   "cast_shadows": true,
+   "colour": [
+    0.34,
+    0.34,
+    0.35
+   ],
+   "material": "grey",
+   "metalness": 0.4,
+   "roughness": 0.45,
+   "triangles": 8476,
+   "vertices": 9633
+  },
+  "sms3_light.obj": {
+   "bbox": [
+    [
+     -0.056,
+     -0.0498,
+     0.0313
+    ],
+    [
+     0.056,
+     0.056,
+     0.1318
+    ]
+   ],
+   "bytes": 279779,
+   "cast_shadows": true,
+   "colour": [
+    0.85,
+    0.85,
+    0.88
+   ],
+   "material": "light",
+   "metalness": 0.0,
+   "roughness": 0.5,
+   "triangles": 3525,
+   "vertices": 3634
+  },
+  "sms3_red.obj": {
+   "bbox": [
+    [
+     -0.0391,
+     -0.0387,
+     0.0434
+    ],
+    [
+     -0.0356,
+     -0.0359,
+     0.0478
+    ]
+   ],
+   "bytes": 964,
+   "cast_shadows": true,
+   "colour": [
+    0.6,
+    0.05,
+    0.03
+   ],
+   "material": "red",
+   "metalness": 0.0,
+   "roughness": 0.4,
+   "triangles": 10,
+   "vertices": 12
+  },
+  "sms3_window.obj": {
+   "bbox": [
+    [
+     -0.0495,
+     -0.0495,
+     0.0748
+    ],
+    [
+     0.0495,
+     0.0495,
+     0.1199
+    ]
+   ],
+   "bytes": 45232,
+   "cast_shadows": true,
+   "colour": [
+    0.16,
+    0.015,
+    0.02
+   ],
+   "material": "window",
+   "metalness": 0.0,
+   "roughness": 0.12,
+   "triangles": 789,
+   "vertices": 452
+  }
+ },
+ "frame": "written frame (metres): origin at the centre of the mounting base (underside of the housing), z up, window / scan direction towards -y, x = width; x = -(z_s - cz), y = -(x_s - cx), z = y_s - y_base (STEP mm; cx = 0.000, cz = 0.000, y_base = -95.011)",
+ "key_positions": {
+  "device_step_tess_bbox_mm_with_cable": [
+   [
+    -283.67,
+    -96.63,
+    -56.0
+   ],
+   [
+    54.96,
+    39.9,
+    56.0
+   ]
+  ],
+  "device_step_tess_bbox_mm_without_cable": [
+   [
+    -56.0,
+    -95.01,
+    -56.0
+   ],
+   [
+    54.96,
+    39.9,
+    56.0
+   ]
+  ],
+  "scan_direction_written": [
+   0,
+   -1,
+   0
+  ],
+  "scan_origin_written_m": [
+   -0.0,
+   -0.0,
+   0.09488
+  ],
+  "scan_plane_height_m": 0.09488,
+  "written_bbox_mm": {
+   "max": [
+    56.0,
+    56.0,
+    134.91
+   ],
+   "min": [
+    -56.0,
+    -54.96,
+    0.0
+   ],
+   "size": [
+    112.0,
+    110.96,
+    134.91
+   ]
+  }
+ },
+ "notice": "SICK AG manufacturer CAD model (STEP MICS3-AAAZXXAZ1PXX): do not redistribute the derived meshes publicly without the user's agreement.",
+ "scan_field": {
+  "apex_step_mm": [
+   [
+    0.0,
+    -19.176,
+    0.0
+   ],
+   [
+    0.0,
+    18.904,
+    0.0
+   ]
+  ],
+  "origin_step_mm": [
+   0.0,
+   -0.136,
+   0.0
+  ],
+  "sector_centre_deg": -0.0,
+  "sector_deg": [
+   -140.03,
+   140.03
+  ],
+  "slit_radius_mm": 5500.0
+ },
+ "source": "MICS3-AAAZXXAZ1PXX.stp",
+ "step_frame": "y_s up (optical head on +y_s, mounting base at the lowest y_s), scan field centred on +x_s, system plug on -x_s",
+ "step_shells": [
+  {
+   "bbox_brep_mm": [
+    [
+     -7717.2,
+     -617.5,
+     -9000.0
+    ],
+    [
+     9000.0,
+     617.3,
+     9000.0
+    ]
+   ],
+   "faces": 82,
+   "index": 0,
+   "path": "required-Viewing-slit-dimensons_mS3-9m / Viewing-slit_conical_and_tilt-error_9m",
+   "role": "scan-field clearance volume (not meshed)"
+  },
+  {
+   "bbox_brep_mm": [
+    [
+     -7699.1,
+     -145.4,
+     -9000.0
+    ],
+    [
+     9000.0,
+     145.1,
+     9000.0
+    ]
+   ],
+   "faces": 69,
+   "index": 1,
+   "path": "required-Viewing-slit-dimensons_mS3-9m / Viewing-slit_conical-error-only_9m",
+   "role": "scan-field clearance volume (not meshed)"
+  },
+  {
+   "bbox_brep_mm": [
+    [
+     -6235.9,
+     126.7,
+     -8469.6
+    ],
+    [
+     113.0,
+     138.0,
+     -5294.1
+    ]
+   ],
+   "faces": 25,
+   "index": 2,
+   "path": "required-Viewing-slit-dimensons_mS3-9m / Viewing-slit_conical-error-only_9m",
+   "role": "scan-field clearance volume (not meshed)"
+  },
+  {
+   "bbox_brep_mm": [
+    [
+     -4714.1,
+     -126.7,
+     -5500.0
+    ],
+    [
+     5500.0,
+     126.5,
+     5500.0
+    ]
+   ],
+   "faces": 77,
+   "index": 3,
+   "path": "required-Viewing-slit-dimensons_mS3-4m_5.5m / Viewing-slit_conical-error-only_4m_5.5m",
+   "role": "scan-field clearance volume (not meshed)"
+  },
+  {
+   "bbox_brep_mm": [
+    [
+     -3656.6,
+     100.9,
+     -4970.1
+    ],
+    [
+     113.6,
+     116.6,
+     -2929.8
+    ]
+   ],
+   "faces": 25,
+   "index": 4,
+   "path": "required-Viewing-slit-dimensons_mS3-4m_5.5m / Viewing-slit_conical-error-only_4m_5.5m",
+   "role": "scan-field clearance volume (not meshed)"
+  },
+  {
+   "bbox_brep_mm": [
+    [
+     -4725.8,
+     -415.4,
+     -5500.0
+    ],
+    [
+     5500.0,
+     415.2,
+     5500.0
+    ]
+   ],
+   "faces": 90,
+   "index": 5,
+   "path": "required-Viewing-slit-dimensons_mS3-4m_5.5m / Viewing-slit_conical_and_tilt-error_4m_5.5m",
+   "role": "scan-field clearance volume (not meshed)"
+  },
+  {
+   "bbox_brep_mm": [
+    [
+     -283.7,
+     -96.7,
+     -59.4
+    ],
+    [
+     73.7,
+     39.9,
+     59.4
+    ]
+   ],
+   "faces": 1335,
+   "index": 6,
+   "path": "MICS3-AAAZXXAZ1P01",
+   "role": "device (meshed)"
+  }
+ ],
+ "tessellation": {
+  "angle_rad": 0.5,
+  "deflection_mm": 0.5
+ },
+ "total_triangles": 22986
+}

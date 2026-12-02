@@ -1,0 +1,50 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR10e.proto"
+EXTERNPROTO "../protos/URControlBox.proto"
+EXTERNPROTO "../protos/URTeachPendant.proto"
+WorldInfo {
+  info [ "Universal Robots accessories demo: CB5 control box and e-Series teach pendant (meshes from the official UR STEP files, tools/ur_accessories_to_meshes.py), UR10e from the Webots library"
+         "(c) 2023 Universal Robots A/S. Use hereof is subject to Universal Robots A/S' Terms and Conditions for Use of Graphical Documentation."
+         "Terms: protos/meshes/ur_accessories/universal-robots.com_legal_terms_and_conditions_for_use_of_graphical_documentation.txt" ]
+  title "UR accessories demo"
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation -0.1607 0.1295 0.9785 1.9300
+  position 0.62 -2.05 1.25
+  near 0.05
+}
+TexturedBackground {
+  texture "factory"
+}
+TexturedBackgroundLight {
+  texture "factory"
+}
+RectangleArena {
+  floorSize 4 4
+  floorTileSize 1 1
+  wallHeight 0.01
+}
+DEF UR10E UR10e {
+  controller "<none>"
+}
+DEF CONTROL_BOX URControlBox {
+  translation 0 0.85 0
+}
+DEF PENDANT_POST Solid {
+  translation 0.55 0.85 0.6
+  children [
+    Shape {
+      appearance PBRAppearance { baseColor 0.85 0.72 0.1 roughness 0.5 metalness 0.2 }
+      geometry Box { size 0.06 0.06 1.2 }
+    }
+  ]
+  name "pendant post"
+  boundingObject Box { size 0.06 0.06 1.2 }
+}
+DEF PENDANT URTeachPendant {
+  translation 0.55 0.82 0.95
+}

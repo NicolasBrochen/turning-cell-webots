@@ -1,0 +1,25 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "../protos/UR3eCad.proto"
+
+WorldInfo {
+  info [ "Universal Robots UR3e built from the official UR CAD (protos/UR3eCad.proto, tools/ur_small_to_proto.py),"
+         "moved by the generic controller ur_cad_demo (each joint in turn, then a few poses)."
+         "© 2023 Universal Robots A/S. Use hereof is subject to Universal Robots A/S' Terms and Conditions for Use of Graphical Documentation." ]
+  title "UR3e CAD demo"
+  basicTimeStep 16
+}
+DEF VIEW Viewpoint {
+  orientation -0.1357 0.0728 0.9881 2.1669
+  position 0.95 -1.25 0.75
+  near 0.02
+}
+TexturedBackground { texture "factory" skybox FALSE skyColor [ 0.2 0.21 0.23 ] luminosity 0.9 }
+DirectionalLight { direction -0.3 -0.45 -1 intensity 1.7 castShadows TRUE }
+DirectionalLight { direction 0.5 0.4 -1 intensity 0.7 castShadows FALSE }
+Floor { size 4 4 tileSize 0.5 0.5 }
+DEF ARM UR3eCad {
+  controller "ur_cad_demo"
+}

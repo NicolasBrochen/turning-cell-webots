@@ -1,0 +1,1588 @@
+{
+ "budget": 23500,
+ "classification": {
+  "door": 22,
+  "frame_box_step_mm": [
+   [
+    -398.5,
+    398.5
+   ],
+   [
+    1.5,
+    1998.5
+   ],
+   [
+    -298.5,
+    298.5
+   ]
+  ],
+  "frame_items": [
+   1,
+   2,
+   7,
+   12,
+   17,
+   24
+  ],
+  "front_sign": 1,
+  "handle": 23,
+  "rear_panel": 30
+ },
+ "deflection_ladder_mm_rad": [
+  [
+   1.0,
+   0.6
+  ],
+  [
+   2.0,
+   0.8
+  ],
+  [
+   4.0,
+   1.0
+  ],
+  [
+   8.0,
+   1.2
+  ]
+ ],
+ "dropped": [],
+ "files": {
+  "ts8_body_black.obj": {
+   "bbox": [
+    [
+     -0.3495,
+     0.176,
+     0.051
+    ],
+    [
+     0.3495,
+     0.199,
+     1.947
+    ]
+   ],
+   "bytes": 28202,
+   "cast_shadows": true,
+   "colour": [
+    0.07,
+    0.07,
+    0.075
+   ],
+   "group": "body",
+   "material": "black",
+   "metalness": 0.2,
+   "roughness": 0.55,
+   "triangles": 388,
+   "vertices": 472
+  },
+  "ts8_body_dark.obj": {
+   "bbox": [
+    [
+     -0.3795,
+     -0.2939,
+     0.026
+    ],
+    [
+     0.3794,
+     0.2939,
+     2.0604
+    ]
+   ],
+   "bytes": 331415,
+   "cast_shadows": true,
+   "colour": [
+    0.16,
+    0.16,
+    0.17
+   ],
+   "group": "body",
+   "material": "dark",
+   "metalness": 0.25,
+   "roughness": 0.5,
+   "triangles": 3438,
+   "vertices": 4839
+  },
+  "ts8_body_grey.obj": {
+   "bbox": [
+    [
+     -0.3962,
+     -0.2978,
+     0.0013
+    ],
+    [
+     0.3962,
+     0.3006,
+     1.976
+    ]
+   ],
+   "bytes": 499347,
+   "cast_shadows": true,
+   "colour": [
+    0.43,
+    0.43,
+    0.44
+   ],
+   "group": "body",
+   "material": "grey",
+   "metalness": 0.4,
+   "roughness": 0.5,
+   "triangles": 5308,
+   "vertices": 7012
+  },
+  "ts8_body_ral7035.obj": {
+   "bbox": [
+    [
+     -0.3985,
+     -0.2998,
+     0.0
+    ],
+    [
+     0.3985,
+     0.3025,
+     2.002
+    ]
+   ],
+   "bytes": 508529,
+   "cast_shadows": true,
+   "colour": [
+    0.77,
+    0.78,
+    0.76
+   ],
+   "group": "body",
+   "material": "ral7035",
+   "metalness": 0.15,
+   "roughness": 0.55,
+   "triangles": 5924,
+   "vertices": 7318
+  },
+  "ts8_door_dark.obj": {
+   "bbox": [
+    [
+     -0.3935,
+     -0.3195,
+     0.949
+    ],
+    [
+     -0.3615,
+     -0.3025,
+     1.074
+    ]
+   ],
+   "bytes": 27617,
+   "cast_shadows": true,
+   "colour": [
+    0.16,
+    0.16,
+    0.17
+   ],
+   "group": "door",
+   "material": "dark",
+   "metalness": 0.25,
+   "roughness": 0.5,
+   "triangles": 366,
+   "vertices": 400
+  },
+  "ts8_door_ral7035.obj": {
+   "bbox": [
+    [
+     -0.3965,
+     -0.3025,
+     0.022
+    ],
+    [
+     0.3955,
+     -0.2805,
+     1.9995
+    ]
+   ],
+   "bytes": 654329,
+   "cast_shadows": true,
+   "colour": [
+    0.77,
+    0.78,
+    0.76
+   ],
+   "group": "door",
+   "material": "ral7035",
+   "metalness": 0.15,
+   "roughness": 0.55,
+   "triangles": 7996,
+   "vertices": 8848
+  }
+ },
+ "frame": "written frame: origin on the floor at the centre of the frame footprint, z up, x = width, y = depth, door towards -y; x = fs*(x_s - cx), y = -fs*(z_s - cz), z = y_s - y_floor (STEP metres), fs = 1, cx = 0.00 mm, cz = 0.00 mm, y_floor = 0.00 mm",
+ "groups": {
+  "body": [
+   "ts8_body_black.obj",
+   "ts8_body_dark.obj",
+   "ts8_body_grey.obj",
+   "ts8_body_ral7035.obj"
+  ],
+  "door": [
+   "ts8_door_dark.obj",
+   "ts8_door_ral7035.obj"
+  ]
+ },
+ "hole_fill_diagonal_mm": {
+  "hardware": 8.0,
+  "sheet": 40.0
+ },
+ "key_positions": {
+  "frame_box": {
+   "max": [
+    0.3985,
+    0.2985,
+    1.9985
+   ],
+   "min": [
+    -0.3985,
+    -0.2985,
+    0.0015
+   ],
+   "size_mm": [
+    797.0,
+    597.0,
+    1997.0
+   ]
+  },
+  "nominal_mm": "800 x 600 x 2000 (W x D x H, Rittal TS 8 8806.500)",
+  "overall": {
+   "max": [
+    0.3985,
+    0.3025,
+    2.0604
+   ],
+   "min": [
+    -0.3985,
+    -0.3195,
+    0.0
+   ],
+   "size_mm": [
+    797.0,
+    622.0,
+    2060.4
+   ]
+  },
+  "shell_box": {
+   "max": [
+    0.3985,
+    0.3025,
+    2.002
+   ],
+   "min": [
+    -0.3985,
+    -0.3025,
+    0.0
+   ],
+   "size_mm": [
+    797.0,
+    605.0,
+    2002.0
+   ]
+  }
+ },
+ "notice": "Rittal TS 8 8806.500 - manufacturer CAD model downloaded from CADENAS PARTcommunity (CADENAS terms of use, STEP licence field: CC BY-ND 4.0). Do not redistribute the derived meshes publicly without agreement.",
+ "parts": [
+  {
+   "bbox_step_mm": [
+    [
+     -384.0,
+     0.0,
+     -284.0
+    ],
+    [
+     384.0,
+     16.5,
+     284.0
+    ]
+   ],
+   "cad_colour": [
+    0.546,
+    0.584,
+    0.552
+   ],
+   "cad_faces": 55,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 8,
+   "group": "body",
+   "holes_filled": 16,
+   "index": 0,
+   "material": "ral7035",
+   "name": "88X6_00_01 (1)",
+   "role": "cap_plate",
+   "triangles": 328
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -398.5,
+     1.5,
+     -298.5
+    ],
+    [
+     398.5,
+     44.0,
+     298.5
+    ]
+   ],
+   "cad_colour": [
+    0.523,
+    0.523,
+    0.523
+   ],
+   "cad_faces": 1590,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 1460,
+   "group": "body",
+   "holes_filled": 1152,
+   "index": 1,
+   "material": "ral7035",
+   "name": "88X6_00_11 (1,RAL 7035)",
+   "role": "frame",
+   "triangles": 1128
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -398.5,
+     28.0,
+     -298.5
+    ],
+    [
+     -356.0,
+     1972.0,
+     -256.0
+    ]
+   ],
+   "cad_colour": [
+    0.523,
+    0.523,
+    0.523
+   ],
+   "cad_faces": 1715,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 1670,
+   "group": "body",
+   "holes_filled": 1222,
+   "index": 2,
+   "material": "ral7035",
+   "name": "8X0X_00_12 (1,RAL 7035)",
+   "role": "frame",
+   "triangles": 410
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -393.3,
+     82.5,
+     -300.6
+    ],
+    [
+     -373.5,
+     117.5,
+     -273.4
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 57,
+   "decimated_to": 150,
+   "deflection_mm": 2.0,
+   "faces_dropped": 1,
+   "group": "body",
+   "holes_filled": 1,
+   "index": 3,
+   "material": "grey",
+   "name": "5830.580 (1)_03",
+   "role": "rear_fastener",
+   "triangles": 146
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -393.3,
+     1882.5,
+     -300.6
+    ],
+    [
+     -373.5,
+     1917.5,
+     -273.4
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 57,
+   "decimated_to": 150,
+   "deflection_mm": 2.0,
+   "faces_dropped": 1,
+   "group": "body",
+   "holes_filled": 1,
+   "index": 4,
+   "material": "grey",
+   "name": "5830.580 (1)_03",
+   "role": "rear_fastener",
+   "triangles": 145
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -393.3,
+     1282.5,
+     -300.6
+    ],
+    [
+     -373.5,
+     1317.5,
+     -273.4
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 57,
+   "decimated_to": 150,
+   "deflection_mm": 2.0,
+   "faces_dropped": 1,
+   "group": "body",
+   "holes_filled": 1,
+   "index": 5,
+   "material": "grey",
+   "name": "5830.580 (1)_03",
+   "role": "rear_fastener",
+   "triangles": 146
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -393.3,
+     682.5,
+     -300.6
+    ],
+    [
+     -373.5,
+     717.5,
+     -273.4
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 57,
+   "decimated_to": 150,
+   "deflection_mm": 2.0,
+   "faces_dropped": 1,
+   "group": "body",
+   "holes_filled": 1,
+   "index": 6,
+   "material": "grey",
+   "name": "5830.580 (1)_03",
+   "role": "rear_fastener",
+   "triangles": 145
+  },
+  {
+   "bbox_step_mm": [
+    [
+     356.0,
+     28.0,
+     -298.5
+    ],
+    [
+     398.5,
+     1972.0,
+     -256.0
+    ]
+   ],
+   "cad_colour": [
+    0.523,
+    0.523,
+    0.523
+   ],
+   "cad_faces": 1715,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 1670,
+   "group": "body",
+   "holes_filled": 1222,
+   "index": 7,
+   "material": "ral7035",
+   "name": "8X0X_00_12 (1,RAL 7035)",
+   "role": "frame",
+   "triangles": 410
+  },
+  {
+   "bbox_step_mm": [
+    [
+     373.5,
+     82.5,
+     -300.6
+    ],
+    [
+     393.3,
+     117.5,
+     -273.4
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 57,
+   "decimated_to": 150,
+   "deflection_mm": 2.0,
+   "faces_dropped": 1,
+   "group": "body",
+   "holes_filled": 1,
+   "index": 8,
+   "material": "grey",
+   "name": "5830.580 (1)_03",
+   "role": "rear_fastener",
+   "triangles": 146
+  },
+  {
+   "bbox_step_mm": [
+    [
+     373.5,
+     1882.5,
+     -300.6
+    ],
+    [
+     393.3,
+     1917.5,
+     -273.4
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 57,
+   "decimated_to": 150,
+   "deflection_mm": 2.0,
+   "faces_dropped": 1,
+   "group": "body",
+   "holes_filled": 1,
+   "index": 9,
+   "material": "grey",
+   "name": "5830.580 (1)_03",
+   "role": "rear_fastener",
+   "triangles": 146
+  },
+  {
+   "bbox_step_mm": [
+    [
+     373.5,
+     1282.5,
+     -300.6
+    ],
+    [
+     393.3,
+     1317.5,
+     -273.4
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 57,
+   "decimated_to": 150,
+   "deflection_mm": 2.0,
+   "faces_dropped": 1,
+   "group": "body",
+   "holes_filled": 1,
+   "index": 10,
+   "material": "grey",
+   "name": "5830.580 (1)_03",
+   "role": "rear_fastener",
+   "triangles": 145
+  },
+  {
+   "bbox_step_mm": [
+    [
+     373.5,
+     682.5,
+     -300.6
+    ],
+    [
+     393.3,
+     717.5,
+     -273.4
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 57,
+   "decimated_to": 150,
+   "deflection_mm": 2.0,
+   "faces_dropped": 1,
+   "group": "body",
+   "holes_filled": 1,
+   "index": 11,
+   "material": "grey",
+   "name": "5830.580 (1)_03",
+   "role": "rear_fastener",
+   "triangles": 145
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -398.5,
+     28.0,
+     256.0
+    ],
+    [
+     -356.0,
+     1972.0,
+     298.5
+    ]
+   ],
+   "cad_colour": [
+    0.523,
+    0.523,
+    0.523
+   ],
+   "cad_faces": 1715,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 1670,
+   "group": "body",
+   "holes_filled": 1222,
+   "index": 12,
+   "material": "ral7035",
+   "name": "8X0X_00_12 (1,RAL 7035)",
+   "role": "frame",
+   "triangles": 410
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -390.3,
+     69.2,
+     274.8
+    ],
+    [
+     -374.9,
+     144.2,
+     297.8
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 78,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 13,
+   "material": "grey",
+   "name": "8800.040",
+   "role": "hinge",
+   "triangles": 556
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -390.3,
+     1869.2,
+     274.8
+    ],
+    [
+     -374.9,
+     1944.2,
+     297.8
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 78,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 14,
+   "material": "grey",
+   "name": "8800.040",
+   "role": "hinge",
+   "triangles": 508
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -390.3,
+     1269.2,
+     274.8
+    ],
+    [
+     -374.9,
+     1344.2,
+     297.8
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 78,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 15,
+   "material": "grey",
+   "name": "8800.040",
+   "role": "hinge",
+   "triangles": 508
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -390.3,
+     669.2,
+     274.8
+    ],
+    [
+     -374.9,
+     744.2,
+     297.8
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 78,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 16,
+   "material": "grey",
+   "name": "8800.040",
+   "role": "hinge",
+   "triangles": 556
+  },
+  {
+   "bbox_step_mm": [
+    [
+     356.0,
+     28.0,
+     256.0
+    ],
+    [
+     398.5,
+     1972.0,
+     298.5
+    ]
+   ],
+   "cad_colour": [
+    0.523,
+    0.523,
+    0.523
+   ],
+   "cad_faces": 1715,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 1670,
+   "group": "body",
+   "holes_filled": 1222,
+   "index": 17,
+   "material": "ral7035",
+   "name": "8X0X_00_12 (1,RAL 7035)",
+   "role": "frame",
+   "triangles": 410
+  },
+  {
+   "bbox_step_mm": [
+    [
+     371.8,
+     73.8,
+     271.9
+    ],
+    [
+     393.4,
+     148.8,
+     299.5
+    ]
+   ],
+   "cad_colour": [
+    0.523,
+    0.523,
+    0.523
+   ],
+   "cad_faces": 33,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 18,
+   "material": "ral7035",
+   "name": "8XXX_00_21_RAL 7035 (1)",
+   "role": "hinge",
+   "triangles": 298
+  },
+  {
+   "bbox_step_mm": [
+    [
+     371.8,
+     1873.8,
+     271.9
+    ],
+    [
+     393.4,
+     1948.8,
+     299.5
+    ]
+   ],
+   "cad_colour": [
+    0.523,
+    0.523,
+    0.523
+   ],
+   "cad_faces": 33,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 19,
+   "material": "ral7035",
+   "name": "8XXX_00_21_RAL 7035 (1)",
+   "role": "hinge",
+   "triangles": 298
+  },
+  {
+   "bbox_step_mm": [
+    [
+     371.8,
+     1273.8,
+     271.9
+    ],
+    [
+     393.4,
+     1348.8,
+     299.5
+    ]
+   ],
+   "cad_colour": [
+    0.523,
+    0.523,
+    0.523
+   ],
+   "cad_faces": 33,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 20,
+   "material": "ral7035",
+   "name": "8XXX_00_21_RAL 7035 (1)",
+   "role": "hinge",
+   "triangles": 298
+  },
+  {
+   "bbox_step_mm": [
+    [
+     371.8,
+     673.8,
+     271.9
+    ],
+    [
+     393.4,
+     748.8,
+     299.5
+    ]
+   ],
+   "cad_colour": [
+    0.523,
+    0.523,
+    0.523
+   ],
+   "cad_faces": 33,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 21,
+   "material": "ral7035",
+   "name": "8XXX_00_21_RAL 7035 (1)",
+   "role": "hinge",
+   "triangles": 298
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -396.5,
+     22.0,
+     280.5
+    ],
+    [
+     395.5,
+     1999.5,
+     302.5
+    ]
+   ],
+   "cad_colour": [
+    0.546,
+    0.584,
+    0.552
+   ],
+   "cad_faces": 2918,
+   "decimated_to": null,
+   "deflection_mm": 2.0,
+   "faces_dropped": 2484,
+   "group": "door",
+   "holes_filled": 1080,
+   "index": 22,
+   "material": "ral7035",
+   "name": "880X_00_15 (1)",
+   "role": "door",
+   "triangles": 7996
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -393.5,
+     949.0,
+     302.5
+    ],
+    [
+     -361.5,
+     1074.0,
+     319.5
+    ]
+   ],
+   "cad_colour": [
+    0.546,
+    0.584,
+    0.552
+   ],
+   "cad_faces": 31,
+   "decimated_to": 500,
+   "deflection_mm": 2.0,
+   "faces_dropped": 1,
+   "group": "door",
+   "holes_filled": 1,
+   "index": 23,
+   "material": "dark",
+   "name": "8XXX_00_25 (1)",
+   "role": "handle",
+   "triangles": 366
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -398.5,
+     1956.0,
+     -298.5
+    ],
+    [
+     398.5,
+     1998.5,
+     298.5
+    ]
+   ],
+   "cad_colour": [
+    0.523,
+    0.523,
+    0.523
+   ],
+   "cad_faces": 1590,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 1460,
+   "group": "body",
+   "holes_filled": 1152,
+   "index": 24,
+   "material": "ral7035",
+   "name": "88X6_00_11 (1,RAL 7035)",
+   "role": "frame",
+   "triangles": 1128
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -383.8,
+     1987.3,
+     -283.8
+    ],
+    [
+     383.8,
+     2002.0,
+     283.8
+    ]
+   ],
+   "cad_colour": [
+    0.546,
+    0.584,
+    0.552
+   ],
+   "cad_faces": 30,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 8,
+   "group": "body",
+   "holes_filled": 12,
+   "index": 25,
+   "material": "ral7035",
+   "name": "88X6_00_13 (1)",
+   "role": "cap_plate",
+   "triangles": 204
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -379.5,
+     1988.0,
+     -294.9
+    ],
+    [
+     -355.8,
+     2061.1,
+     -240.6
+    ]
+   ],
+   "cad_colour": [
+    0.216,
+    0.216,
+    0.216
+   ],
+   "cad_faces": 12,
+   "decimated_to": 250,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 26,
+   "material": "dark",
+   "name": "8XXX_00_14",
+   "role": "lifting_part",
+   "triangles": 249
+  },
+  {
+   "bbox_step_mm": [
+    [
+     355.5,
+     1988.0,
+     -294.9
+    ],
+    [
+     379.2,
+     2061.1,
+     -240.6
+    ]
+   ],
+   "cad_colour": [
+    0.216,
+    0.216,
+    0.216
+   ],
+   "cad_faces": 12,
+   "decimated_to": 250,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 27,
+   "material": "dark",
+   "name": "8XXX_00_14",
+   "role": "lifting_part",
+   "triangles": 249
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -379.5,
+     1988.0,
+     240.1
+    ],
+    [
+     -355.8,
+     2061.1,
+     294.4
+    ]
+   ],
+   "cad_colour": [
+    0.216,
+    0.216,
+    0.216
+   ],
+   "cad_faces": 12,
+   "decimated_to": 250,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 28,
+   "material": "dark",
+   "name": "8XXX_00_14",
+   "role": "lifting_part",
+   "triangles": 250
+  },
+  {
+   "bbox_step_mm": [
+    [
+     355.5,
+     1988.0,
+     240.1
+    ],
+    [
+     379.2,
+     2061.1,
+     294.4
+    ]
+   ],
+   "cad_colour": [
+    0.216,
+    0.216,
+    0.216
+   ],
+   "cad_faces": 12,
+   "decimated_to": 250,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 29,
+   "material": "dark",
+   "name": "8XXX_00_14",
+   "role": "lifting_part",
+   "triangles": 250
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -396.0,
+     1.5,
+     -302.5
+    ],
+    [
+     396.0,
+     1998.5,
+     -284.5
+    ]
+   ],
+   "cad_colour": [
+    0.546,
+    0.584,
+    0.552
+   ],
+   "cad_faces": 33,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 4,
+   "group": "body",
+   "holes_filled": 4,
+   "index": 30,
+   "material": "ral7035",
+   "name": "880X_00_18 (1)",
+   "role": "rear_panel",
+   "triangles": 304
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -328.5,
+     26.0,
+     -272.5
+    ],
+    [
+     -271.5,
+     46.0,
+     272.5
+    ]
+   ],
+   "cad_colour": [
+    0.216,
+    0.216,
+    0.216
+   ],
+   "cad_faces": 234,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 125,
+   "group": "body",
+   "holes_filled": 238,
+   "index": 31,
+   "material": "dark",
+   "name": "8XX6_00_20 (1)",
+   "role": "interior_panel",
+   "triangles": 924
+  },
+  {
+   "bbox_step_mm": [
+    [
+     271.5,
+     26.0,
+     -272.5
+    ],
+    [
+     328.5,
+     46.0,
+     272.5
+    ]
+   ],
+   "cad_colour": [
+    0.216,
+    0.216,
+    0.216
+   ],
+   "cad_faces": 234,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 125,
+   "group": "body",
+   "holes_filled": 238,
+   "index": 32,
+   "material": "dark",
+   "name": "8XX6_00_20 (1)",
+   "role": "interior_panel",
+   "triangles": 924
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -349.5,
+     51.0,
+     -199.0
+    ],
+    [
+     349.5,
+     1947.0,
+     -176.0
+    ]
+   ],
+   "cad_colour": [
+    0.098,
+    0.098,
+    0.098
+   ],
+   "cad_faces": 96,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 54,
+   "group": "body",
+   "holes_filled": 44,
+   "index": 33,
+   "material": "black",
+   "name": "880X_00_19_M51(1)",
+   "role": "interior_panel",
+   "triangles": 388
+  },
+  {
+   "bbox_step_mm": [
+    [
+     305.0,
+     35.0,
+     -199.0
+    ],
+    [
+     349.5,
+     86.0,
+     -149.5
+    ]
+   ],
+   "cad_colour": [
+    0.216,
+    0.216,
+    0.216
+   ],
+   "cad_faces": 80,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 34,
+   "material": "dark",
+   "name": "8XXX_00_19_M51GSR(1)",
+   "role": "bracket",
+   "triangles": 300
+  },
+  {
+   "bbox_step_mm": [
+    [
+     324.5,
+     3.0,
+     -205.9
+    ],
+    [
+     395.8,
+     47.0,
+     -164.9
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 91,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 35,
+   "material": "grey",
+   "name": "8XXX_00_19HUR(1)",
+   "role": "hinge",
+   "triangles": 300
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -349.5,
+     35.0,
+     -199.0
+    ],
+    [
+     -305.0,
+     86.0,
+     -149.5
+    ]
+   ],
+   "cad_colour": [
+    0.216,
+    0.216,
+    0.216
+   ],
+   "cad_faces": 80,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 36,
+   "material": "dark",
+   "name": "8XXX_00_19_M51GSL(1)",
+   "role": "bracket",
+   "triangles": 300
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -395.8,
+     3.0,
+     -205.9
+    ],
+    [
+     -324.5,
+     47.0,
+     -164.9
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 91,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 37,
+   "material": "grey",
+   "name": "8XXX_00_19HUL(1)",
+   "role": "hinge",
+   "triangles": 300
+  },
+  {
+   "bbox_step_mm": [
+    [
+     315.5,
+     1909.5,
+     -202.0
+    ],
+    [
+     365.0,
+     1976.0,
+     -106.3
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 60,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 38,
+   "material": "grey",
+   "name": "8XXX_00_19HR(1)",
+   "role": "bracket",
+   "triangles": 300
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -365.0,
+     1909.5,
+     -202.0
+    ],
+    [
+     -315.5,
+     1976.0,
+     -106.3
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 60,
+   "decimated_to": 300,
+   "deflection_mm": 2.0,
+   "faces_dropped": 0,
+   "group": "body",
+   "holes_filled": 0,
+   "index": 39,
+   "material": "grey",
+   "name": "8XXX_00_19HL(1)",
+   "role": "bracket",
+   "triangles": 300
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -330.0,
+     1.5,
+     -231.5
+    ],
+    [
+     330.0,
+     18.0,
+     -156.5
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 35,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 3,
+   "group": "body",
+   "holes_filled": 3,
+   "index": 40,
+   "material": "grey",
+   "name": "88X6_00_02 (1)",
+   "role": "gland_plate",
+   "triangles": 233
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -330.0,
+     1.5,
+     -156.5
+    ],
+    [
+     330.0,
+     22.1,
+     -6.5
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 36,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 6,
+   "group": "body",
+   "holes_filled": 6,
+   "index": 41,
+   "material": "grey",
+   "name": "88X6_00_03 (1)",
+   "role": "gland_plate",
+   "triangles": 350
+  },
+  {
+   "bbox_step_mm": [
+    [
+     -330.0,
+     1.5,
+     -43.5
+    ],
+    [
+     330.0,
+     18.0,
+     231.5
+    ]
+   ],
+   "cad_colour": [
+    0.434,
+    0.434,
+    0.434
+   ],
+   "cad_faces": 35,
+   "decimated_to": null,
+   "deflection_mm": 1.0,
+   "faces_dropped": 3,
+   "group": "body",
+   "holes_filled": 3,
+   "index": 42,
+   "material": "grey",
+   "name": "88X6_00_04 (1)",
+   "role": "gland_plate",
+   "triangles": 233
+  }
+ ],
+ "source": "TS8 8806.500 (1).stp",
+ "step_axes": {
+  "depth": "z_s",
+  "front": "+z_s",
+  "up": "y_s",
+  "width": "x_s"
+ },
+ "step_licence_field": "License CC BY-ND 4.0 (STEP FILE_NAME author); CADENAS terms of use apply",
+ "terms_file": "ts8_readme-and-terms-of-use-3d-cad-models.txt",
+ "total_triangles": 23420
+}

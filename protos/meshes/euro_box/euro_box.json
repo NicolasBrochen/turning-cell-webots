@@ -1,0 +1,190 @@
+{
+ "budget": 15000,
+ "cad_name": "Rako Box 600x400x220",
+ "collision_boxes": {
+  "floor": {
+   "centre": [
+    0.0,
+    0.0,
+    0.0015
+   ],
+   "size": [
+    0.564,
+    0.364,
+    0.003
+   ]
+  },
+  "wall_xm": {
+   "centre": [
+    -0.2805,
+    0.0,
+    0.1115
+   ],
+   "size": [
+    0.003,
+    0.364,
+    0.217
+   ]
+  },
+  "wall_xp": {
+   "centre": [
+    0.2805,
+    0.0,
+    0.1115
+   ],
+   "size": [
+    0.003,
+    0.364,
+    0.217
+   ]
+  },
+  "wall_ym": {
+   "centre": [
+    0.0,
+    -0.1805,
+    0.1115
+   ],
+   "size": [
+    0.558,
+    0.003,
+    0.217
+   ]
+  },
+  "wall_yp": {
+   "centre": [
+    0.0,
+    0.1805,
+    0.1115
+   ],
+   "size": [
+    0.558,
+    0.003,
+    0.217
+   ]
+  }
+ },
+ "faces": 172,
+ "files": {
+  "eb600_body_plastic.obj": {
+   "bbox": [
+    [
+     -0.3,
+     -0.2,
+     0.0
+    ],
+    [
+     0.3,
+     0.2,
+     0.22
+    ]
+   ],
+   "bytes": 178988,
+   "cast_shadows": true,
+   "colour": [
+    0.1,
+    0.3,
+    0.65
+   ],
+   "group": "body",
+   "material": "plastic",
+   "metalness": 0.0,
+   "roughness": 0.55,
+   "sha256": "1946e0ef496337e8a85bf3572800267de4159c88308d62526776ca596da20c44",
+   "triangles": 2332,
+   "vertices": 2656
+  }
+ },
+ "frame": "written frame (m): origin on the floor-contact plane at the centre of the footprint, x = long side (0.6), y = short side (0.4), z up (0.22); x = (x_s - 300.0) / 1000, y = (y_s - 200.0) / 1000, z = (z_s - -0.0) / 1000 (STEP mm); winding kept",
+ "key_positions": {
+  "bbox_step_mm": [
+   [
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   [
+    600.0,
+    400.0,
+    220.0
+   ]
+  ],
+  "bbox_written_m": [
+   [
+    -0.3,
+    -0.2,
+    0.0
+   ],
+   [
+    0.3,
+    0.2,
+    0.22
+   ]
+  ],
+  "contact_patch_mm": [
+   564.0,
+   364.0
+  ],
+  "floor_thickness_mm": 3.0,
+  "floor_top_z_mm": 3.0,
+  "height_mm": 220.0,
+  "inner_clear_mm": {
+   "x": 558.0,
+   "y": 358.0,
+   "z": 217.0
+  },
+  "inner_x_mm": [
+   -279.0,
+   279.0
+  ],
+  "inner_y_mm": [
+   -179.0,
+   179.0
+  ],
+  "outer_structural_x_mm": [
+   -282.0,
+   282.0
+  ],
+  "outer_structural_y_mm": [
+   -182.0,
+   182.0
+  ],
+  "size_mm": [
+   600.0,
+   400.0,
+   220.0
+  ],
+  "wall_thickness_mm": 3.0
+ },
+ "measured_mm_step_frame": {
+  "floor": [
+   0.0,
+   3.0
+  ],
+  "samples": 45,
+  "x_wall_hi": [
+   579.0,
+   582.0
+  ],
+  "x_wall_lo": [
+   18.0,
+   21.0
+  ],
+  "y_wall_hi": [
+   379.0,
+   382.0
+  ],
+  "y_wall_lo": [
+   18.0,
+   21.0
+  ]
+ },
+ "notice": "Vendor CAD model: do not redistribute the derived meshes publicly without the user's agreement.",
+ "source": "Euro Box 600x400x220.stp",
+ "source_sha256": "70ddcd6f3c0197914de11787bc9bf8878efbeeefbc4fdd11733d737d68468ec3",
+ "tessellation": {
+  "angle_rad": 0.3,
+  "deflection_mm": 0.1
+ },
+ "total_triangles": 2332,
+ "volume_cm3": 2198.0
+}

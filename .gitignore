@@ -13,4 +13,9 @@ site/.build.log
 
 # CAO fournisseur volumineuse (Haas ST-20) : non versionnée, voir README
 cad/*.zip
-cad/haas_st20/
+# CAO des fabricants : fichiers dans ~/CAD (dossier partagé), liens symboliques ici ; ne pas publier (licences)
+cad/haas_st20
+cad/euro_box
+cad/rittal_ts8
+cad/sick_microscan3
+cad/werma_kombisign71

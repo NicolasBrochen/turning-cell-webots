@@ -178,11 +178,15 @@ PROTO = r"""#VRML_SIM R2025a utf8
 #   unclamped (open) = position < 0.2 mm; clamped = position stopped within +-0.5 mm of clampAt (the top jaws touch
 #   a part of width clampWidth); position > stroke - 0.2 mm = closed without a part (fault). The joints are
 #   kinematic (no physics): the controller must command the jaws to clampAt when a part is present.
-# Top jaws (procedural soft jaws, to be machined to the part): jawType "flat" (prismatic parts) or "vee" (90 deg
-# V for round parts; clampWidth = distance between the jaw faces at contact = D * sqrt(2) - 2 * vee depth).
+# Top jaws (procedural soft jaws, to be machined to the part): jawType "flat" (prismatic parts), "vee" (90 deg
+# V notch cut vertically: round parts standing upright; clampWidth = distance between the jaw faces at contact =
+# D * sqrt(2) - 2 * vee depth) or "hvee" (90 deg V notch cut horizontally, its axis parallel to the jaw faces (along
+# y): round parts lying along the jaws; same clampWidth formula; the upper edge of the V mouth is flush with the top of
+# the jaw, so the V axis is at jawHeight - veeDepth above the jaw seat; the part is centred by the V, no ledges; the
+# V holds a part of diameter D on its flanks only if veeDepth >= D / (2 sqrt 2); veeDepth <= jawThickness - 3 mm).
 # The inner faces of the top jaws are clampWidth apart when the jaw position equals clampAt, a ledge of
-# supportHeight x supportWidth on each jaw carries the part. Parts go in `workpiece` (frame: centre of the vice,
-# on the ledges, i.e. at the underside of the clamped part).
+# supportHeight x supportWidth on each jaw carries the part ("flat" / "vee"). Parts go in `workpiece` (frame: centre
+# of the vice, on the ledges, i.e. at the underside of the clamped part; "hvee": on the V axis).
 
 PROTO SchunkKSP3 [
   field SFVec3f    translation      0 0 0
@@ -192,14 +196,14 @@ PROTO SchunkKSP3 [
   field SFString   deviceName       ""       # device name prefix (unique per vice inside one Robot)
   field SFFloat    jawPosition      0        # initial jaw position, m (0 = open)
   field SFFloat    plateThickness   0.02     # base plate between the table and the vice (T-slot bolts), m; 0 = none
-  field SFString   jawType          "flat"   # top jaws: "flat" or "vee"
+  field SFString   jawType          "flat"   # top jaws: "flat", "vee" (vertical V) or "hvee" (horizontal V)
   field SFFloat    clampWidth       0.05     # distance between the top jaw faces at contact, m
   field SFFloat    clampAt          -1       # jaw position at contact, m (-1: 60 %% of the stroke)
   field SFFloat    jawHeight        0.03     # top jaw height above the base jaw seat, m
   field SFFloat    jawThickness     0.02     # top jaw thickness along the stroke, m
   field SFFloat    supportHeight    0.008    # ledge under the part, m (0 = none)
   field SFFloat    supportWidth     0.004    # ledge width, m
-  field SFFloat    veeDepth         0.012    # depth of the V notch (jawType "vee"), m
+  field SFFloat    veeDepth         0.012    # depth of the V notch (jawType "vee" / "hvee"), m
   field SFColor    jawColor         0.80 0.81 0.83   # soft jaws (aluminium)
   field SFBool     purgeNozzle      TRUE     # cleaning air nozzle blowing across the jaws
   field SFFloat    purgeTransparency 1       # 1 = no jet; ~0.6 = jet visible (not used by the template: change it live)
@@ -226,6 +230,39 @@ PROTO SchunkKSP3 [
     const vd = clamp(fields.veeDepth.value, 0, 0.45 * w);
     const vee = fields.jawType.value === 'vee';
     const zs = S.seat;                                   // top jaw seat above the mounting face
+    const hvee = fields.jawType.value === 'hvee';
+    const vdh = clamp(fields.veeDepth.value, 0, Math.min(0.45 * jh, jt - 0.003));  // "hvee": V depth (= half height
+                                                         // of the V mouth), 3 mm of jaw left behind the V apex
+    const zv = zs + jh - vdh;                            // "hvee": V axis height (upper mouth edge at the jaw top)
+    // convex prism (IndexedFaceSet) from a polygon [[x, z], ...] in the x-z plane between y0 and y1; the polygon is
+    // made clockwise in (x, z) so that the faces point outwards (ccw TRUE)
+    function prismXZ(P, y0, y1) {
+      const n = P.length;
+      const area = P.reduce((A, p, i) => A + p[0] * P[(i + 1) %% n][1] - P[(i + 1) %% n][0] * p[1], 0);
+      if (area > 0) P = P.slice().reverse();
+      let pts = '', idx = '';
+      for (const [x, z] of P) pts += f5(x) + ' ' + f5(y0) + ' ' + f5(z) + ', ';
+      for (const [x, z] of P) pts += f5(x) + ' ' + f5(y1) + ' ' + f5(z) + ', ';
+      for (let i = n - 1; i >= 0; i--) idx += i + ' ';
+      idx += '-1 ';
+      for (let i = 0; i < n; i++) idx += (n + i) + ' ';
+      idx += '-1 ';
+      for (let i = 0; i < n; i++) {
+        const j = (i + 1) %% n;
+        idx += i + ' ' + j + ' ' + (n + j) + ' ' + (n + i) + ' -1 ';
+      }
+      return 'IndexedFaceSet { coord Coordinate { point [ ' + pts + '] } coordIndex [ ' + idx + '] creaseAngle 0.2 }';
+    }
+    // "hvee" top jaw of side s: blocks below / above the V mouth and the two halves of the V, polygons (x, z)
+    function hveePolys(s) {
+      const xf = s * (cw / 2 + at), xo = xf + s * jt, xa = xf + s * vdh;
+      const P = [];
+      if (zv - vdh - zs > 1e-6) P.push([[xf, zs], [xo, zs], [xo, zv - vdh], [xf, zv - vdh]]);
+      P.push([[xf, zv - vdh], [xo, zv - vdh], [xo, zv], [xa, zv]]);
+      P.push([[xa, zv], [xo, zv], [xo, zv + vdh], [xf, zv + vdh]]);
+      if (zs + jh - zv - vdh > 1e-6) P.push([[xf, zv + vdh], [xo, zv + vdh], [xo, zs + jh], [xf, zs + jh]]);
+      return P;
+    }
     // convex prism (IndexedFaceSet) from a counter-clockwise polygon [[x, y], ...] between z0 and z1
     function prism(P, z0, z1) {
       const n = P.length;
@@ -248,6 +285,12 @@ PROTO SchunkKSP3 [
       const xo = xf + s * jt;                            // outer face
       const polys = [];
       const R = (a, b, y0, y1) => [[Math.min(a, b), y0], [Math.max(a, b), y0], [Math.max(a, b), y1], [Math.min(a, b), y1]];
+      if (hvee && vdh > 0) {
+        let out = '';
+        for (const P of hveePolys(s))
+          out += 'Shape { appearance DEF_JAW_APP geometry ' + prismXZ(P, -w / 2, w / 2) + ' } ';
+        return out;
+      }
       if (vee && vd > 0) {
         // two convex halves around the V notch (apex at xf + s * vd, mouth +-vd on the face)
         const half = (sy) => {
@@ -276,6 +319,16 @@ PROTO SchunkKSP3 [
     function jawBox(s) {                                  // bounding box of base + top jaw (jaw frame, open)
       const g = s < 0 ? S.jawA : S.jawB;
       const xf = s * (cw / 2 + at), xo = xf + s * jt;
+      if (hvee && vdh > 0) {                              // base jaw + block under the V + block behind the V apex
+        const bx = (x0, x1, z0, z1) => 'Pose { translation ' + f5((x0 + x1) / 2) + ' 0 ' + f5((z0 + z1) / 2) +
+          ' children [ Box { size ' + f5(Math.abs(x1 - x0)) + ' ' + f5(w) + ' ' + f5(z1 - z0) + ' } ] } ';
+        const xa = xf + s * vdh;
+        let b = bx(g[0][0], g[1][0], g[0][2], zs);
+        if (zv - vdh - zs > 1e-6) b += bx(xf, xo, zs, zv - vdh);
+        b += bx(xa, xo, zv - vdh, zv + vdh);
+        if (zs + jh - zv - vdh > 1e-6) b += bx(xf, xo, zv + vdh, zs + jh);
+        return 'Group { children [ ' + b + '] }';
+      }
       const x0 = Math.min(g[0][0], xf, xo), x1 = Math.max(g[1][0], xf, xo);
       return 'Group { children [ Pose { translation ' + f5((g[0][0] + g[1][0]) / 2) + ' 0 ' + f5((g[0][2] + zs) / 2) +
              ' children [ Box { size ' + f5(g[1][0] - g[0][0]) + ' ' + f5(w) + ' ' + f5(zs - g[0][2]) + ' } ] } ' +
@@ -365,7 +418,7 @@ PROTO SchunkKSP3 [
           }
           %%< } >%%
           Pose {
-            translation 0 0 %%<= f5(zs + sh) >%%
+            translation 0 0 %%<= f5(hvee ? zv : zs + sh) >%%
             children IS workpiece
           }
           SliderJoint {

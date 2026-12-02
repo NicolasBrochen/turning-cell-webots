@@ -1,0 +1,3364 @@
+{
+ "control_box": {
+  "decimation": {
+   "after": 54935,
+   "before": 164556,
+   "kept_fraction": 0.2874
+  },
+  "files": {
+   "urcb_body_cabinet.obj": {
+    "bbox": [
+     [
+      -0.2248,
+      -0.1119,
+      0.1
+     ],
+     [
+      0.2248,
+      0.1119,
+      0.3995
+     ]
+    ],
+    "bytes": 818739,
+    "cast_shadows": true,
+    "colour": [
+     0.62,
+     0.62,
+     0.61
+    ],
+    "group": "body",
+    "material": "cabinet",
+    "metalness": 0.3,
+    "roughness": 0.5,
+    "triangles": 10814,
+    "vertices": 10772
+   },
+   "urcb_body_connector_1.obj": {
+    "bbox": [
+     [
+      -0.1938,
+      -0.0792,
+      0.0629
+     ],
+     [
+      0.2195,
+      0.0969,
+      0.1088
+     ]
+    ],
+    "bytes": 2643021,
+    "cast_shadows": true,
+    "colour": [
+     0.08,
+     0.08,
+     0.09
+    ],
+    "group": "body",
+    "material": "connector",
+    "metalness": 0.1,
+    "roughness": 0.5,
+    "triangles": 21845,
+    "vertices": 35543
+   },
+   "urcb_body_connector_2.obj": {
+    "bbox": [
+     [
+      -0.1282,
+      -0.0313,
+      0.0653
+     ],
+     [
+      -0.0914,
+      0.0036,
+      0.0996
+     ]
+    ],
+    "bytes": 232909,
+    "cast_shadows": true,
+    "colour": [
+     0.08,
+     0.08,
+     0.09
+    ],
+    "group": "body",
+    "material": "connector",
+    "metalness": 0.1,
+    "roughness": 0.5,
+    "triangles": 1867,
+    "vertices": 3258
+   },
+   "urcb_body_dark.obj": {
+    "bbox": [
+     [
+      -0.2312,
+      -0.1269,
+      0.0845
+     ],
+     [
+      0.2312,
+      0.1268,
+      0.4484
+     ]
+    ],
+    "bytes": 2314026,
+    "cast_shadows": true,
+    "colour": [
+     0.2,
+     0.21,
+     0.22
+    ],
+    "group": "body",
+    "material": "dark",
+    "metalness": 0.2,
+    "roughness": 0.5,
+    "triangles": 19929,
+    "vertices": 30877
+   },
+   "urcb_feet_feet.obj": {
+    "bbox": [
+     [
+      -0.1705,
+      -0.1055,
+      -0.0001
+     ],
+     [
+      0.1705,
+      0.1116,
+      0.1003
+     ]
+    ],
+    "bytes": 45461,
+    "cast_shadows": true,
+    "colour": [
+     0.55,
+     0.56,
+     0.57
+    ],
+    "group": "feet",
+    "material": "feet",
+    "metalness": 0.5,
+    "roughness": 0.45,
+    "triangles": 468,
+    "vertices": 650
+   }
+  },
+  "frame": "box frame: origin on the floor under the feet, x = width, y = depth (front door towards -y), z up; x = x_s, y = -z_s, z = y_s - y_floor (STEP metres), y_floor = -249.8 mm",
+  "groups": {
+   "body": [
+    "urcb_body_cabinet.obj",
+    "urcb_body_connector_1.obj",
+    "urcb_body_connector_2.obj",
+    "urcb_body_dark.obj"
+   ],
+   "feet": [
+    "urcb_feet_feet.obj"
+   ]
+  },
+  "key_positions": {
+   "cabinet_box": {
+    "x": [
+     -0.2248,
+     0.2248
+    ],
+    "y": [
+     -0.1054,
+     0.1119
+    ],
+    "z": [
+     0.1,
+     0.3995
+    ]
+   },
+   "datasheet_mm": "460 x 449 x 254 (W x H x D, UR e-Series control box)",
+   "feet_boxes": [
+    {
+     "x": [
+      -0.1705,
+      -0.1255
+     ],
+     "y": [
+      -0.1054,
+      0.1117
+     ],
+     "z": [
+      0.0,
+      0.1
+     ]
+    },
+    {
+     "x": [
+      0.1255,
+      0.1705
+     ],
+     "y": [
+      -0.1054,
+      0.1117
+     ],
+     "z": [
+      0.0,
+      0.1
+     ]
+    }
+   ],
+   "feet_height": 0.1,
+   "overall_with_feet": {
+    "max": [
+     0.2312,
+     0.1268,
+     0.4484
+    ],
+    "min": [
+     -0.2312,
+     -0.1269,
+     -0.0001
+    ],
+    "size_mm": [
+     462.4,
+     253.7,
+     448.5
+    ]
+   },
+   "overall_without_feet": {
+    "max": [
+     0.2312,
+     0.1268,
+     0.4484
+    ],
+    "min": [
+     -0.2312,
+     -0.1269,
+     0.0629
+    ],
+    "size_mm": [
+     462.4,
+     253.7,
+     385.5
+    ]
+   }
+  },
+  "notice": "(c) 2023 Universal Robots A/S. Use hereof is subject to Universal Robots A/S' Terms and Conditions for Use of Graphical Documentation.",
+  "parts": [
+   {
+    "bbox_step_mm": [
+     [
+      -224.8,
+      -149.8,
+      -111.9
+     ],
+     [
+      224.8,
+      149.7,
+      105.4
+     ]
+    ],
+    "faces": 464,
+    "group": "body",
+    "index": 0,
+    "material": "cabinet",
+    "triangles": 9626
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -219.8,
+      -144.8,
+      94.1
+     ],
+     [
+      219.8,
+      144.7,
+      111.8
+     ]
+    ],
+    "faces": 92,
+    "group": "body",
+    "index": 1,
+    "material": "cabinet",
+    "triangles": 1192
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -187.3,
+      -16.0,
+      93.8
+     ],
+     [
+      -155.7,
+      16.0,
+      117.8
+     ]
+    ],
+    "faces": 73,
+    "group": "body",
+    "index": 2,
+    "material": "dark",
+    "triangles": 1378
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -183.0,
+      -11.5,
+      99.4
+     ],
+     [
+      -160.0,
+      11.5,
+      111.8
+     ]
+    ],
+    "faces": 56,
+    "group": "body",
+    "index": 3,
+    "material": "dark",
+    "triangles": 872
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -179.4,
+      -8.0,
+      92.8
+     ],
+     [
+      -163.6,
+      7.9,
+      117.8
+     ]
+    ],
+    "faces": 36,
+    "group": "body",
+    "index": 4,
+    "material": "dark",
+    "triangles": 880
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -183.5,
+      -12.0,
+      110.8
+     ],
+     [
+      -159.5,
+      12.0,
+      111.6
+     ]
+    ],
+    "faces": 30,
+    "group": "body",
+    "index": 6,
+    "material": "dark",
+    "triangles": 176
+   },
+   {
+    "bbox_step_mm": [
+     [
+      168.1,
+      -153.1,
+      -98.0
+     ],
+     [
+      216.1,
+      -117.3,
+      -68.0
+     ]
+    ],
+    "faces": 1675,
+    "group": "body",
+    "index": 7,
+    "material": "dark",
+    "triangles": 15692
+   },
+   {
+    "bbox_step_mm": [
+     [
+      169.1,
+      -150.7,
+      -97.0
+     ],
+     [
+      215.1,
+      -149.3,
+      -69.0
+     ]
+    ],
+    "faces": 71,
+    "group": "body",
+    "index": 8,
+    "material": "connector",
+    "triangles": 2818
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -170.5,
+      -249.8,
+      -111.7
+     ],
+     [
+      -125.5,
+      -149.8,
+      105.4
+     ]
+    ],
+    "faces": 89,
+    "group": "feet",
+    "index": 9,
+    "material": "feet",
+    "triangles": 816
+   },
+   {
+    "bbox_step_mm": [
+     [
+      125.5,
+      -249.8,
+      -111.7
+     ],
+     [
+      170.5,
+      -149.8,
+      105.4
+     ]
+    ],
+    "faces": 89,
+    "group": "feet",
+    "index": 10,
+    "material": "feet",
+    "triangles": 816
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -227.6,
+      -130.4,
+      -92.4
+     ],
+     [
+      -216.7,
+      -122.7,
+      -84.7
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 11,
+    "material": "dark",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -70.6,
+      -152.6,
+      -61.0
+     ],
+     [
+      -62.8,
+      -141.8,
+      -53.3
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 12,
+    "material": "connector",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -71.0,
+      -149.3,
+      -73.4
+     ],
+     [
+      72.5,
+      -147.6,
+      25.1
+     ]
+    ],
+    "faces": 84,
+    "group": "body",
+    "index": 14,
+    "material": "connector",
+    "triangles": 2754
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -224.3,
+      -142.8,
+      -92.8
+     ],
+     [
+      -222.5,
+      -44.3,
+      50.7
+     ]
+    ],
+    "faces": 84,
+    "group": "body",
+    "index": 16,
+    "material": "dark",
+    "triangles": 2786
+   },
+   {
+    "bbox_step_mm": [
+     [
+      105.5,
+      -152.7,
+      -53.0
+     ],
+     [
+      134.9,
+      -141.7,
+      -23.3
+     ]
+    ],
+    "faces": 69,
+    "group": "body",
+    "index": 17,
+    "material": "connector",
+    "triangles": 1028
+   },
+   {
+    "bbox_step_mm": [
+     [
+      105.3,
+      -152.7,
+      -0.9
+     ],
+     [
+      135.1,
+      -141.7,
+      28.6
+     ]
+    ],
+    "faces": 69,
+    "group": "body",
+    "index": 18,
+    "material": "connector",
+    "triangles": 1028
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -66.9,
+      149.7,
+      -24.7
+     ],
+     [
+      66.9,
+      198.6,
+      0.3
+     ]
+    ],
+    "faces": 55,
+    "group": "body",
+    "index": 19,
+    "material": "dark",
+    "triangles": 1294
+   },
+   {
+    "bbox_step_mm": [
+     [
+      81.6,
+      51.1,
+      101.8
+     ],
+     [
+      105.5,
+      75.0,
+      126.8
+     ]
+    ],
+    "faces": 332,
+    "group": "body",
+    "index": 20,
+    "material": "dark",
+    "triangles": 2188
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -106.4,
+      51.1,
+      101.8
+     ],
+     [
+      -82.5,
+      75.0,
+      126.8
+     ]
+    ],
+    "faces": 332,
+    "group": "body",
+    "index": 21,
+    "material": "dark",
+    "triangles": 2188
+   },
+   {
+    "bbox_step_mm": [
+     [
+      193.1,
+      118.1,
+      -126.9
+     ],
+     [
+      217.0,
+      142.0,
+      -101.9
+     ]
+    ],
+    "faces": 332,
+    "group": "body",
+    "index": 22,
+    "material": "dark",
+    "triangles": 2188
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -217.0,
+      118.1,
+      -126.9
+     ],
+     [
+      -193.1,
+      142.0,
+      -101.9
+     ]
+    ],
+    "faces": 332,
+    "group": "body",
+    "index": 23,
+    "material": "dark",
+    "triangles": 2188
+   },
+   {
+    "bbox_step_mm": [
+     [
+      142.0,
+      -155.4,
+      66.9
+     ],
+     [
+      154.0,
+      -153.8,
+      78.8
+     ]
+    ],
+    "faces": 6,
+    "group": "body",
+    "index": 24,
+    "material": "connector",
+    "triangles": 176
+   },
+   {
+    "bbox_step_mm": [
+     [
+      142.1,
+      -155.4,
+      -84.1
+     ],
+     [
+      153.9,
+      -153.8,
+      -72.2
+     ]
+    ],
+    "faces": 6,
+    "group": "body",
+    "index": 25,
+    "material": "connector",
+    "triangles": 176
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -154.0,
+      -155.4,
+      66.9
+     ],
+     [
+      -142.0,
+      -153.8,
+      78.8
+     ]
+    ],
+    "faces": 6,
+    "group": "body",
+    "index": 26,
+    "material": "connector",
+    "triangles": 176
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -154.0,
+      -155.4,
+      -84.1
+     ],
+     [
+      -142.0,
+      -153.8,
+      -72.2
+     ]
+    ],
+    "faces": 6,
+    "group": "body",
+    "index": 27,
+    "material": "connector",
+    "triangles": 176
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -153.0,
+      -161.4,
+      -83.1
+     ],
+     [
+      -143.0,
+      -141.4,
+      -73.2
+     ]
+    ],
+    "faces": 38,
+    "group": "body",
+    "index": 28,
+    "material": "connector",
+    "triangles": 854
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -153.0,
+      -161.4,
+      67.9
+     ],
+     [
+      -143.0,
+      -141.4,
+      77.8
+     ]
+    ],
+    "faces": 38,
+    "group": "body",
+    "index": 29,
+    "material": "connector",
+    "triangles": 854
+   },
+   {
+    "bbox_step_mm": [
+     [
+      143.0,
+      -161.4,
+      -83.1
+     ],
+     [
+      153.0,
+      -141.4,
+      -73.2
+     ]
+    ],
+    "faces": 38,
+    "group": "body",
+    "index": 30,
+    "material": "connector",
+    "triangles": 854
+   },
+   {
+    "bbox_step_mm": [
+     [
+      143.1,
+      -161.4,
+      67.8
+     ],
+     [
+      152.9,
+      -141.4,
+      77.8
+     ]
+    ],
+    "faces": 38,
+    "group": "body",
+    "index": 31,
+    "material": "connector",
+    "triangles": 854
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -231.2,
+      132.8,
+      -48.3
+     ],
+     [
+      -227.5,
+      142.5,
+      -18.4
+     ]
+    ],
+    "faces": 617,
+    "group": "body",
+    "index": 32,
+    "material": "dark",
+    "triangles": 3814
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -231.0,
+      -1.2,
+      -105.9
+     ],
+     [
+      -217.8,
+      143.8,
+      39.1
+     ]
+    ],
+    "faces": 309,
+    "group": "body",
+    "index": 33,
+    "material": "dark",
+    "triangles": 3416
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -227.8,
+      1.3,
+      -103.4
+     ],
+     [
+      -198.5,
+      141.3,
+      36.6
+     ]
+    ],
+    "faces": 151,
+    "group": "body",
+    "index": 34,
+    "material": "dark",
+    "triangles": 9228
+   },
+   {
+    "bbox_step_mm": [
+     [
+      164.7,
+      -152.6,
+      12.6
+     ],
+     [
+      172.4,
+      -141.8,
+      20.3
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 35,
+    "material": "connector",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      190.3,
+      -179.7,
+      -8.9
+     ],
+     [
+      191.9,
+      -178.1,
+      2.8
+     ]
+    ],
+    "faces": 35,
+    "group": "body",
+    "index": 36,
+    "material": "connector",
+    "triangles": 834
+   },
+   {
+    "bbox_step_mm": [
+     [
+      192.2,
+      -179.7,
+      -8.9
+     ],
+     [
+      193.8,
+      -178.1,
+      2.8
+     ]
+    ],
+    "faces": 35,
+    "group": "body",
+    "index": 37,
+    "material": "connector",
+    "triangles": 834
+   },
+   {
+    "bbox_step_mm": [
+     [
+      183.6,
+      -173.0,
+      -21.4
+     ],
+     [
+      187.5,
+      -169.1,
+      -0.1
+     ]
+    ],
+    "faces": 138,
+    "group": "body",
+    "index": 38,
+    "material": "connector",
+    "triangles": 2408
+   },
+   {
+    "bbox_step_mm": [
+     [
+      190.1,
+      -173.9,
+      -22.2
+     ],
+     [
+      194.0,
+      -170.0,
+      -0.9
+     ]
+    ],
+    "faces": 138,
+    "group": "body",
+    "index": 39,
+    "material": "connector",
+    "triangles": 2408
+   },
+   {
+    "bbox_step_mm": [
+     [
+      187.3,
+      -168.6,
+      -21.4
+     ],
+     [
+      191.2,
+      -164.7,
+      -0.1
+     ]
+    ],
+    "faces": 138,
+    "group": "body",
+    "index": 40,
+    "material": "connector",
+    "triangles": 2408
+   },
+   {
+    "bbox_step_mm": [
+     [
+      192.9,
+      -168.6,
+      -21.4
+     ],
+     [
+      196.8,
+      -164.7,
+      -0.1
+     ]
+    ],
+    "faces": 138,
+    "group": "body",
+    "index": 41,
+    "material": "connector",
+    "triangles": 2408
+   },
+   {
+    "bbox_step_mm": [
+     [
+      196.6,
+      -172.9,
+      -21.4
+     ],
+     [
+      200.5,
+      -169.1,
+      -0.1
+     ]
+    ],
+    "faces": 138,
+    "group": "body",
+    "index": 42,
+    "material": "connector",
+    "triangles": 2408
+   },
+   {
+    "bbox_step_mm": [
+     [
+      200.6,
+      -154.4,
+      -44.6
+     ],
+     [
+      206.2,
+      -144.0,
+      -39.0
+     ]
+    ],
+    "faces": 33,
+    "group": "body",
+    "index": 44,
+    "material": "connector",
+    "triangles": 856
+   },
+   {
+    "bbox_step_mm": [
+     [
+      178.0,
+      -154.4,
+      -44.6
+     ],
+     [
+      183.6,
+      -144.0,
+      -39.0
+     ]
+    ],
+    "faces": 33,
+    "group": "body",
+    "index": 45,
+    "material": "connector",
+    "triangles": 856
+   },
+   {
+    "bbox_step_mm": [
+     [
+      178.0,
+      -154.4,
+      -22.0
+     ],
+     [
+      183.6,
+      -144.0,
+      -16.4
+     ]
+    ],
+    "faces": 33,
+    "group": "body",
+    "index": 46,
+    "material": "connector",
+    "triangles": 856
+   },
+   {
+    "bbox_step_mm": [
+     [
+      200.6,
+      -154.4,
+      -22.0
+     ],
+     [
+      206.2,
+      -144.0,
+      -16.4
+     ]
+    ],
+    "faces": 33,
+    "group": "body",
+    "index": 47,
+    "material": "connector",
+    "triangles": 856
+   },
+   {
+    "bbox_step_mm": [
+     [
+      178.0,
+      -157.5,
+      -44.6
+     ],
+     [
+      206.1,
+      -145.5,
+      -16.5
+     ]
+    ],
+    "faces": 235,
+    "group": "body",
+    "index": 50,
+    "material": "connector",
+    "triangles": 5130
+   },
+   {
+    "bbox_step_mm": [
+     [
+      179.8,
+      -184.9,
+      -3.5
+     ],
+     [
+      204.3,
+      -160.6,
+      -2.1
+     ]
+    ],
+    "faces": 4,
+    "group": "body",
+    "index": 51,
+    "material": "connector",
+    "triangles": 968
+   },
+   {
+    "bbox_step_mm": [
+     [
+      178.0,
+      -186.7,
+      -44.6
+     ],
+     [
+      206.1,
+      -155.5,
+      9.4
+     ]
+    ],
+    "faces": 632,
+    "group": "body",
+    "index": 52,
+    "material": "connector",
+    "triangles": 8328
+   },
+   {
+    "bbox_step_mm": [
+     [
+      178.0,
+      -185.8,
+      -44.5
+     ],
+     [
+      206.1,
+      -157.5,
+      -12.1
+     ]
+    ],
+    "faces": 123,
+    "group": "body",
+    "index": 53,
+    "material": "connector",
+    "triangles": 2310
+   },
+   {
+    "bbox_step_mm": [
+     [
+      181.4,
+      -183.3,
+      -25.9
+     ],
+     [
+      202.7,
+      -162.8,
+      9.3
+     ]
+    ],
+    "faces": 645,
+    "group": "body",
+    "index": 54,
+    "material": "connector",
+    "triangles": 13000
+   },
+   {
+    "bbox_step_mm": [
+     [
+      187.6,
+      -173.8,
+      -26.0
+     ],
+     [
+      188.9,
+      -172.0,
+      -25.9
+     ]
+    ],
+    "faces": 13,
+    "group": "body",
+    "index": 55,
+    "material": "connector",
+    "triangles": 124
+   },
+   {
+    "bbox_step_mm": [
+     [
+      190.9,
+      -169.6,
+      -26.0
+     ],
+     [
+      193.2,
+      -167.3,
+      -25.9
+     ]
+    ],
+    "faces": 6,
+    "group": "body",
+    "index": 56,
+    "material": "connector",
+    "triangles": 176
+   },
+   {
+    "bbox_step_mm": [
+     [
+      191.7,
+      -167.9,
+      -26.0
+     ],
+     [
+      192.5,
+      -167.7,
+      -25.9
+     ]
+    ],
+    "faces": 6,
+    "group": "body",
+    "index": 57,
+    "material": "connector",
+    "triangles": 12
+   },
+   {
+    "bbox_step_mm": [
+     [
+      191.5,
+      -168.2,
+      -26.0
+     ],
+     [
+      192.7,
+      -168.0,
+      -25.9
+     ]
+    ],
+    "faces": 6,
+    "group": "body",
+    "index": 58,
+    "material": "connector",
+    "triangles": 12
+   },
+   {
+    "bbox_step_mm": [
+     [
+      191.3,
+      -169.3,
+      -26.0
+     ],
+     [
+      192.9,
+      -168.3,
+      -25.9
+     ]
+    ],
+    "faces": 10,
+    "group": "body",
+    "index": 59,
+    "material": "connector",
+    "triangles": 28
+   },
+   {
+    "bbox_step_mm": [
+     [
+      180.4,
+      -173.6,
+      -20.5
+     ],
+     [
+      181.8,
+      -168.1,
+      -8.0
+     ]
+    ],
+    "faces": 11,
+    "group": "body",
+    "index": 60,
+    "material": "connector",
+    "triangles": 48
+   },
+   {
+    "bbox_step_mm": [
+     [
+      202.3,
+      -173.6,
+      -20.5
+     ],
+     [
+      203.7,
+      -168.1,
+      -8.0
+     ]
+    ],
+    "faces": 11,
+    "group": "body",
+    "index": 61,
+    "material": "connector",
+    "triangles": 48
+   },
+   {
+    "bbox_step_mm": [
+     [
+      184.3,
+      -174.8,
+      -26.0
+     ],
+     [
+      184.8,
+      -173.6,
+      -25.9
+     ]
+    ],
+    "faces": 8,
+    "group": "body",
+    "index": 62,
+    "material": "connector",
+    "triangles": 20
+   },
+   {
+    "bbox_step_mm": [
+     [
+      187.7,
+      -176.8,
+      -26.0
+     ],
+     [
+      188.5,
+      -175.6,
+      -25.9
+     ]
+    ],
+    "faces": 15,
+    "group": "body",
+    "index": 63,
+    "material": "connector",
+    "triangles": 96
+   },
+   {
+    "bbox_step_mm": [
+     [
+      195.6,
+      -176.8,
+      -26.0
+     ],
+     [
+      196.4,
+      -175.5,
+      -25.9
+     ]
+    ],
+    "faces": 18,
+    "group": "body",
+    "index": 64,
+    "material": "connector",
+    "triangles": 138
+   },
+   {
+    "bbox_step_mm": [
+     [
+      199.1,
+      -174.9,
+      -26.0
+     ],
+     [
+      199.9,
+      -173.6,
+      -25.9
+     ]
+    ],
+    "faces": 15,
+    "group": "body",
+    "index": 65,
+    "material": "connector",
+    "triangles": 52
+   },
+   {
+    "bbox_step_mm": [
+     [
+      195.0,
+      -173.8,
+      -26.0
+     ],
+     [
+      196.7,
+      -172.0,
+      -25.9
+     ]
+    ],
+    "faces": 13,
+    "group": "body",
+    "index": 66,
+    "material": "connector",
+    "triangles": 44
+   },
+   {
+    "bbox_step_mm": [
+     [
+      194.7,
+      -170.7,
+      -26.0
+     ],
+     [
+      195.8,
+      -168.9,
+      -25.9
+     ]
+    ],
+    "faces": 20,
+    "group": "body",
+    "index": 67,
+    "material": "connector",
+    "triangles": 144
+   },
+   {
+    "bbox_step_mm": [
+     [
+      191.5,
+      -165.6,
+      -26.0
+     ],
+     [
+      192.6,
+      -163.8,
+      -25.9
+     ]
+    ],
+    "faces": 18,
+    "group": "body",
+    "index": 68,
+    "material": "connector",
+    "triangles": 158
+   },
+   {
+    "bbox_step_mm": [
+     [
+      188.0,
+      -170.7,
+      -26.0
+     ],
+     [
+      189.7,
+      -168.9,
+      -25.9
+     ]
+    ],
+    "faces": 12,
+    "group": "body",
+    "index": 69,
+    "material": "connector",
+    "triangles": 148
+   },
+   {
+    "bbox_step_mm": [
+     [
+      188.6,
+      -181.4,
+      -26.9
+     ],
+     [
+      195.5,
+      -174.5,
+      6.5
+     ]
+    ],
+    "faces": 452,
+    "group": "body",
+    "index": 70,
+    "material": "connector",
+    "triangles": 5959
+   },
+   {
+    "bbox_step_mm": [
+     [
+      199.1,
+      -186.1,
+      -38.0
+     ],
+     [
+      205.1,
+      -173.7,
+      -32.0
+     ]
+    ],
+    "faces": 47,
+    "group": "body",
+    "index": 71,
+    "material": "connector",
+    "triangles": 1056
+   },
+   {
+    "bbox_step_mm": [
+     [
+      179.0,
+      -186.1,
+      -38.0
+     ],
+     [
+      185.0,
+      -173.7,
+      -32.0
+     ]
+    ],
+    "faces": 47,
+    "group": "body",
+    "index": 72,
+    "material": "connector",
+    "triangles": 1056
+   },
+   {
+    "bbox_step_mm": [
+     [
+      227.5,
+      132.7,
+      -48.3
+     ],
+     [
+      231.2,
+      142.5,
+      -18.4
+     ]
+    ],
+    "faces": 617,
+    "group": "body",
+    "index": 73,
+    "material": "dark",
+    "triangles": 3814
+   },
+   {
+    "bbox_step_mm": [
+     [
+      217.8,
+      -1.3,
+      -105.9
+     ],
+     [
+      231.0,
+      143.7,
+      39.1
+     ]
+    ],
+    "faces": 309,
+    "group": "body",
+    "index": 74,
+    "material": "dark",
+    "triangles": 3416
+   },
+   {
+    "bbox_step_mm": [
+     [
+      198.5,
+      1.2,
+      -103.4
+     ],
+     [
+      227.8,
+      141.2,
+      36.6
+     ]
+    ],
+    "faces": 151,
+    "group": "body",
+    "index": 75,
+    "material": "dark",
+    "triangles": 9228
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -193.8,
+      -151.0,
+      -21.9
+     ],
+     [
+      -157.8,
+      -149.8,
+      18.1
+     ]
+    ],
+    "faces": 22,
+    "group": "body",
+    "index": 76,
+    "material": "connector",
+    "triangles": 468
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -178.5,
+      -153.4,
+      10.4
+     ],
+     [
+      -173.1,
+      -141.0,
+      15.9
+     ]
+    ],
+    "faces": 27,
+    "group": "body",
+    "index": 77,
+    "material": "connector",
+    "triangles": 588
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -178.5,
+      -153.4,
+      -19.6
+     ],
+     [
+      -173.1,
+      -141.0,
+      -14.1
+     ]
+    ],
+    "faces": 27,
+    "group": "body",
+    "index": 78,
+    "material": "connector",
+    "triangles": 668
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -227.6,
+      -52.4,
+      -24.9
+     ],
+     [
+      -216.8,
+      -44.7,
+      -17.2
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 79,
+    "material": "dark",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -227.6,
+      -142.4,
+      -24.9
+     ],
+     [
+      -216.8,
+      -134.7,
+      -17.2
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 80,
+    "material": "dark",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -227.6,
+      -64.4,
+      -92.4
+     ],
+     [
+      -216.8,
+      -56.7,
+      -84.7
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 81,
+    "material": "dark",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -227.6,
+      -130.4,
+      42.6
+     ],
+     [
+      -216.8,
+      -122.7,
+      50.3
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 82,
+    "material": "dark",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -227.6,
+      -64.4,
+      42.6
+     ],
+     [
+      -216.8,
+      -56.7,
+      50.3
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 83,
+    "material": "dark",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -3.1,
+      -152.6,
+      17.0
+     ],
+     [
+      4.7,
+      -141.8,
+      24.7
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 84,
+    "material": "connector",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -3.1,
+      -152.6,
+      -73.0
+     ],
+     [
+      4.7,
+      -141.8,
+      -65.3
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 85,
+    "material": "connector",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -70.6,
+      -152.6,
+      5.0
+     ],
+     [
+      -62.8,
+      -141.8,
+      12.7
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 86,
+    "material": "connector",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      64.4,
+      -152.6,
+      -61.0
+     ],
+     [
+      72.2,
+      -141.8,
+      -53.3
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 87,
+    "material": "connector",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      64.4,
+      -152.6,
+      5.0
+     ],
+     [
+      72.2,
+      -141.8,
+      12.7
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 88,
+    "material": "connector",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      164.7,
+      -152.6,
+      -55.4
+     ],
+     [
+      172.4,
+      -141.8,
+      -47.7
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 89,
+    "material": "connector",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      211.7,
+      -152.6,
+      -55.4
+     ],
+     [
+      219.4,
+      -141.8,
+      -47.7
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 90,
+    "material": "connector",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      211.7,
+      -152.6,
+      12.6
+     ],
+     [
+      219.4,
+      -141.8,
+      20.3
+     ]
+    ],
+    "faces": 21,
+    "group": "body",
+    "index": 91,
+    "material": "connector",
+    "triangles": 304
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -124.7,
+      -152.7,
+      -52.9
+     ],
+     [
+      -94.9,
+      -141.7,
+      -23.4
+     ]
+    ],
+    "faces": 69,
+    "group": "body",
+    "index": 92,
+    "material": "connector",
+    "triangles": 1028
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -107.8,
+      -178.9,
+      1.5
+     ],
+     [
+      -102.6,
+      -168.3,
+      6.5
+     ]
+    ],
+    "faces": 9,
+    "group": "body",
+    "index": 95,
+    "material": "connector",
+    "triangles": 151
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -128.2,
+      -184.1,
+      -3.5
+     ],
+     [
+      -91.4,
+      -162.5,
+      31.2
+     ]
+    ],
+    "faces": 177,
+    "group": "body",
+    "index": 100,
+    "material": "connector",
+    "triangles": 3252
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -121.0,
+      -175.2,
+      2.5
+     ],
+     [
+      -98.6,
+      -163.8,
+      25.1
+     ]
+    ],
+    "faces": 9,
+    "group": "body",
+    "index": 101,
+    "material": "connector",
+    "triangles": 334
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -106.7,
+      -178.9,
+      21.8
+     ],
+     [
+      -100.1,
+      -168.3,
+      25.3
+     ]
+    ],
+    "faces": 10,
+    "group": "body",
+    "index": 102,
+    "material": "connector",
+    "triangles": 169
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -112.0,
+      -178.9,
+      23.2
+     ],
+     [
+      -105.3,
+      -168.3,
+      26.7
+     ]
+    ],
+    "faces": 11,
+    "group": "body",
+    "index": 103,
+    "material": "connector",
+    "triangles": 165
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -122.8,
+      -153.4,
+      1.4
+     ],
+     [
+      -122.5,
+      -152.2,
+      2.2
+     ]
+    ],
+    "faces": 1,
+    "group": "body",
+    "index": 104,
+    "material": "connector",
+    "triangles": 42
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -117.0,
+      -178.9,
+      21.2
+     ],
+     [
+      -111.8,
+      -168.3,
+      26.2
+     ]
+    ],
+    "faces": 10,
+    "group": "body",
+    "index": 105,
+    "material": "connector",
+    "triangles": 154
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -102.4,
+      -178.9,
+      15.8
+     ],
+     [
+      -97.4,
+      -168.3,
+      21.0
+     ]
+    ],
+    "faces": 9,
+    "group": "body",
+    "index": 106,
+    "material": "connector",
+    "triangles": 157
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -121.3,
+      -178.9,
+      17.0
+     ],
+     [
+      -117.7,
+      -168.3,
+      23.6
+     ]
+    ],
+    "faces": 11,
+    "group": "body",
+    "index": 107,
+    "material": "connector",
+    "triangles": 157
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -126.9,
+      -153.7,
+      18.6
+     ],
+     [
+      -126.1,
+      -151.9,
+      19.7
+     ]
+    ],
+    "faces": 1,
+    "group": "body",
+    "index": 108,
+    "material": "connector",
+    "triangles": 38
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -95.9,
+      -152.8,
+      22.4
+     ],
+     [
+      -95.6,
+      -151.8,
+      23.1
+     ]
+    ],
+    "faces": 1,
+    "group": "body",
+    "index": 109,
+    "material": "connector",
+    "triangles": 52
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -123.3,
+      -153.4,
+      3.3
+     ],
+     [
+      -123.3,
+      -152.2,
+      3.4
+     ]
+    ],
+    "faces": 1,
+    "group": "body",
+    "index": 110,
+    "material": "connector",
+    "triangles": 2
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -122.7,
+      -178.9,
+      11.6
+     ],
+     [
+      -119.2,
+      -168.3,
+      18.3
+     ]
+    ],
+    "faces": 11,
+    "group": "body",
+    "index": 111,
+    "material": "connector",
+    "triangles": 159
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -124.5,
+      -153.3,
+      6.7
+     ],
+     [
+      -124.3,
+      -152.9,
+      7.2
+     ]
+    ],
+    "faces": 1,
+    "group": "body",
+    "index": 112,
+    "material": "connector",
+    "triangles": 8
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -123.7,
+      -153.4,
+      3.6
+     ],
+     [
+      -123.1,
+      -152.2,
+      4.4
+     ]
+    ],
+    "faces": 3,
+    "group": "body",
+    "index": 113,
+    "material": "connector",
+    "triangles": 34
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -122.2,
+      -178.9,
+      6.7
+     ],
+     [
+      -117.2,
+      -168.3,
+      11.9
+     ]
+    ],
+    "faces": 9,
+    "group": "body",
+    "index": 114,
+    "material": "connector",
+    "triangles": 156
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -119.5,
+      -178.9,
+      2.4
+     ],
+     [
+      -112.9,
+      -168.3,
+      5.9
+     ]
+    ],
+    "faces": 10,
+    "group": "body",
+    "index": 115,
+    "material": "connector",
+    "triangles": 167
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -114.3,
+      -178.9,
+      1.0
+     ],
+     [
+      -107.6,
+      -168.3,
+      4.5
+     ]
+    ],
+    "faces": 9,
+    "group": "body",
+    "index": 116,
+    "material": "connector",
+    "triangles": 160
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -100.4,
+      -178.9,
+      9.4
+     ],
+     [
+      -96.9,
+      -168.3,
+      16.1
+     ]
+    ],
+    "faces": 9,
+    "group": "body",
+    "index": 117,
+    "material": "connector",
+    "triangles": 149
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -127.2,
+      -153.3,
+      13.1
+     ],
+     [
+      -127.0,
+      -152.9,
+      13.6
+     ]
+    ],
+    "faces": 1,
+    "group": "body",
+    "index": 118,
+    "material": "connector",
+    "triangles": 8
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -94.7,
+      -153.4,
+      18.9
+     ],
+     [
+      -94.4,
+      -153.0,
+      19.5
+     ]
+    ],
+    "faces": 1,
+    "group": "body",
+    "index": 119,
+    "material": "connector",
+    "triangles": 6
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -125.5,
+      -153.5,
+      20.4
+     ],
+     [
+      -125.2,
+      -151.9,
+      20.7
+     ]
+    ],
+    "faces": 2,
+    "group": "body",
+    "index": 120,
+    "material": "connector",
+    "triangles": 2
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -128.2,
+      -168.3,
+      -3.6
+     ],
+     [
+      -91.4,
+      -150.2,
+      31.3
+     ]
+    ],
+    "faces": 176,
+    "group": "body",
+    "index": 121,
+    "material": "connector",
+    "triangles": 3201
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -126.4,
+      -153.4,
+      10.1
+     ],
+     [
+      -126.1,
+      -152.2,
+      11.0
+     ]
+    ],
+    "faces": 2,
+    "group": "body",
+    "index": 122,
+    "material": "connector",
+    "triangles": 11
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -127.2,
+      -152.7,
+      12.0
+     ],
+     [
+      -126.9,
+      -152.2,
+      12.6
+     ]
+    ],
+    "faces": 1,
+    "group": "body",
+    "index": 127,
+    "material": "connector",
+    "triangles": 3
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -124.8,
+      -153.3,
+      6.5
+     ],
+     [
+      -124.6,
+      -152.9,
+      7.0
+     ]
+    ],
+    "faces": 1,
+    "group": "body",
+    "index": 129,
+    "material": "connector",
+    "triangles": 8
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -126.5,
+      -165.3,
+      -2.7
+     ],
+     [
+      -93.1,
+      -136.1,
+      30.4
+     ]
+    ],
+    "faces": 46,
+    "group": "body",
+    "index": 137,
+    "material": "dark",
+    "triangles": 2846
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -127.6,
+      -153.4,
+      12.9
+     ],
+     [
+      -127.3,
+      -152.2,
+      13.6
+     ]
+    ],
+    "faces": 1,
+    "group": "body",
+    "index": 138,
+    "material": "connector",
+    "triangles": 24
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -122.0,
+      -153.7,
+      25.1
+     ],
+     [
+      -121.2,
+      -151.9,
+      26.2
+     ]
+    ],
+    "faces": 1,
+    "group": "body",
+    "index": 139,
+    "material": "connector",
+    "triangles": 38
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -101.9,
+      -178.9,
+      4.1
+     ],
+     [
+      -98.3,
+      -168.3,
+      10.7
+     ]
+    ],
+    "faces": 10,
+    "group": "body",
+    "index": 140,
+    "material": "connector",
+    "triangles": 156
+   }
+  ],
+  "skipped": [
+   {
+    "bbox_step_mm": [
+     [
+      -179.1,
+      -7.6,
+      101.7
+     ],
+     [
+      -163.9,
+      7.6,
+      103.8
+     ]
+    ],
+    "faces": 6,
+    "index": 5,
+    "reason": "hidden inside the cabinet",
+    "triangles": 200
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -78.2,
+      -147.6,
+      -76.2
+     ],
+     [
+      79.8,
+      -145.6,
+      27.8
+     ]
+    ],
+    "faces": 24,
+    "index": 13,
+    "reason": "hidden inside the cabinet",
+    "triangles": 676
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -222.6,
+      -145.5,
+      -100.1
+     ],
+     [
+      -220.5,
+      -41.5,
+      57.9
+     ]
+    ],
+    "faces": 24,
+    "index": 15,
+    "reason": "hidden inside the cabinet",
+    "triangles": 676
+   },
+   {
+    "bbox_step_mm": [
+     [
+      162.5,
+      -147.4,
+      -57.5
+     ],
+     [
+      221.6,
+      -145.4,
+      22.5
+     ]
+    ],
+    "faces": 28,
+    "index": 43,
+    "reason": "hidden inside the cabinet",
+    "triangles": 936
+   },
+   {
+    "bbox_step_mm": [
+     [
+      162.5,
+      -148.6,
+      -57.5
+     ],
+     [
+      221.6,
+      -147.6,
+      22.5
+     ]
+    ],
+    "faces": 42,
+    "index": 48,
+    "reason": "hidden inside the cabinet",
+    "triangles": 816
+   },
+   {
+    "bbox_step_mm": [
+     [
+      162.5,
+      -147.6,
+      -57.5
+     ],
+     [
+      221.6,
+      -147.4,
+      22.5
+     ]
+    ],
+    "faces": 39,
+    "index": 49,
+    "reason": "hidden inside the cabinet",
+    "triangles": 744
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -187.9,
+      14.9,
+      -94.2
+     ],
+     [
+      -159.8,
+      127.6,
+      18.6
+     ]
+    ],
+    "faces": 682,
+    "index": 93,
+    "reason": "hidden inside the cabinet",
+    "triangles": 13782
+   },
+   {
+    "bbox_step_mm": [
+     [
+      -189.6,
+      11.3,
+      -97.9
+     ],
+     [
+      -151.5,
+      131.4,
+      22.2
+     ]
+    ],
+    "faces": 1699,
+    "index": 94,
+    "reason": "hidden inside the cabinet",
+    "triangles": 32416
+   },
+   {
+    "faces": 2,
+    "index": 96,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 2,
+    "index": 97,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 2,
+    "index": 98,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 2,
+    "index": 99,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 1,
+    "index": 123,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 1,
+    "index": 124,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 1,
+    "index": 125,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 1,
+    "index": 126,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 1,
+    "index": 128,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 1,
+    "index": 130,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 1,
+    "index": 131,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 1,
+    "index": 132,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 1,
+    "index": 133,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 1,
+    "index": 134,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 1,
+    "index": 135,
+    "reason": "no geometry / no triangles"
+   },
+   {
+    "faces": 1,
+    "index": 136,
+    "reason": "no geometry / no triangles"
+   }
+  ],
+  "source": "707-209-01_simplified.STEP",
+  "tessellation": {
+   "angle_rad": 0.6,
+   "deflection_mm": 1.0
+  },
+  "total_triangles": 54923
+ },
+ "licence": "Universal Robots Terms and Conditions for Use of Graphical Documentation v1.01 (simulation use permitted; public redistribution only in a package including the terms; keep the notice)",
+ "notice": "(c) 2023 Universal Robots A/S. Use hereof is subject to Universal Robots A/S' Terms and Conditions for Use of Graphical Documentation.",
+ "teach_pendant": {
+  "cad_colours": {
+   "(0.0, 0.0, 0.0)": {
+    "material": "black",
+    "triangles": 1282
+   },
+   "(0.0, 0.0, 1.0)": {
+    "material": "black",
+    "triangles": 3255
+   },
+   "(0.0, 0.527, 0.0)": {
+    "material": "green",
+    "triangles": 365
+   },
+   "(0.01, 0.01, 0.01)": {
+    "material": "black",
+    "triangles": 99
+   },
+   "(0.012, 0.012, 0.012)": {
+    "material": "black",
+    "triangles": 4135
+   },
+   "(0.051, 0.051, 0.051)": {
+    "material": "black",
+    "triangles": 1451
+   },
+   "(0.061, 0.061, 0.061)": {
+    "material": "black",
+    "triangles": 16
+   },
+   "(0.072, 0.072, 0.072)": {
+    "material": "black",
+    "triangles": 182
+   },
+   "(0.198, 0.591, 1.0)": {
+    "material": "bezel",
+    "triangles": 27738
+   },
+   "(0.216, 0.216, 0.216)": {
+    "material": "grey",
+    "triangles": 520
+   },
+   "(0.235, 0.235, 0.235)": {
+    "material": "grey",
+    "triangles": 8
+   },
+   "(0.242, 0.262, 0.262)": {
+    "material": "grey",
+    "triangles": 20952
+   },
+   "(0.376, 0.342, 0.305)": {
+    "material": "grey",
+    "triangles": 497
+   },
+   "(0.44, 0.01, 0.01)": {
+    "material": "estop",
+    "triangles": 1640
+   },
+   "(0.527, 0.527, 0.0)": {
+    "material": "yellow",
+    "triangles": 452
+   },
+   "(0.527, 0.527, 0.527)": {
+    "material": "grey",
+    "triangles": 2560
+   },
+   "(0.591, 0.638, 0.855)": {
+    "material": "back",
+    "triangles": 76607
+   },
+   "(0.597, 0.644, 0.863)": {
+    "material": "back",
+    "triangles": 44
+   },
+   "(0.784, 0.784, 0.784)": {
+    "material": "grey",
+    "triangles": 2304
+   },
+   "(0.888, 0.539, 0.027)": {
+    "material": "yellow",
+    "triangles": 320
+   },
+   "(0.973, 0.503, 0.231)": {
+    "material": "yellow",
+    "triangles": 26
+   },
+   "(1.0, 0.0, 0.0)": {
+    "material": "black",
+    "triangles": 2779
+   },
+   "(1.0, 0.319, 0.319)": {
+    "material": "black",
+    "triangles": 54
+   },
+   "(1.0, 1.0, 1.0)": {
+    "material": "screen",
+    "triangles": 28
+   }
+  },
+  "decimation": {
+   "after": 54906,
+   "before": 147314,
+   "kept_fraction": 0.3682
+  },
+  "dropped": [
+   {
+    "faces": 4,
+    "index": 9,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 40,
+    "index": 10,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 799,
+    "index": 11,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 26,
+    "index": 12,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 22,
+    "index": 13,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 8,
+    "index": 14,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 8,
+    "index": 15,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 22,
+    "index": 16,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 22,
+    "index": 17,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 8,
+    "index": 18,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 8,
+    "index": 19,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 8,
+    "index": 20,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 26,
+    "index": 21,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 26,
+    "index": 22,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 32,
+    "index": 23,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 26,
+    "index": 24,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 32,
+    "index": 25,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 6,
+    "index": 26,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 6,
+    "index": 27,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 224,
+    "index": 28,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 21,
+    "index": 29,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 8,
+    "index": 30,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 5,
+    "index": 31,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 6,
+    "index": 32,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 21,
+    "index": 33,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 5,
+    "index": 34,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 8,
+    "index": 35,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 22,
+    "index": 36,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 22,
+    "index": 37,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 8,
+    "index": 38,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 8,
+    "index": 39,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 22,
+    "index": 40,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 22,
+    "index": 41,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 22,
+    "index": 42,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 9,
+    "index": 43,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 9,
+    "index": 44,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 9,
+    "index": 45,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 9,
+    "index": 46,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 9,
+    "index": 47,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 9,
+    "index": 48,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 9,
+    "index": 49,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 9,
+    "index": 50,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 8,
+    "index": 51,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 15,
+    "index": 52,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 16,
+    "index": 53,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 19,
+    "index": 54,
+    "reason": "cable / connector (above the casing)"
+   },
+   {
+    "faces": 792,
+    "index": 55,
+    "reason": "cable / connector (above the casing)"
+   }
+  ],
+  "files": {
+   "urtp_pendant_back_1.obj": {
+    "bbox": [
+     [
+      -0.1499,
+      -0.0364,
+      0.0002
+     ],
+     [
+      0.1499,
+      -0.0067,
+      0.2319
+     ]
+    ],
+    "bytes": 2513034,
+    "cast_shadows": true,
+    "colour": [
+     0.23,
+     0.24,
+     0.25
+    ],
+    "group": "pendant",
+    "material": "back",
+    "metalness": 0.0,
+    "roughness": 0.6,
+    "triangles": 21721,
+    "vertices": 32264
+   },
+   "urtp_pendant_back_2.obj": {
+    "bbox": [
+     [
+      -0.1499,
+      -0.0307,
+      0.0002
+     ],
+     [
+      0.1499,
+      -0.0074,
+      0.2319
+     ]
+    ],
+    "bytes": 669202,
+    "cast_shadows": true,
+    "colour": [
+     0.23,
+     0.24,
+     0.25
+    ],
+    "group": "pendant",
+    "material": "back",
+    "metalness": 0.0,
+    "roughness": 0.6,
+    "triangles": 6326,
+    "vertices": 8840
+   },
+   "urtp_pendant_bezel.obj": {
+    "bbox": [
+     [
+      -0.15,
+      -0.0401,
+      0.0
+     ],
+     [
+      0.15,
+      -0.0119,
+      0.232
+     ]
+    ],
+    "bytes": 1133600,
+    "cast_shadows": true,
+    "colour": [
+     0.78,
+     0.79,
+     0.8
+    ],
+    "group": "pendant",
+    "material": "bezel",
+    "metalness": 0.0,
+    "roughness": 0.5,
+    "triangles": 10161,
+    "vertices": 14917
+   },
+   "urtp_pendant_black.obj": {
+    "bbox": [
+     [
+      -0.1481,
+      -0.0315,
+      0.0005
+     ],
+     [
+      0.1473,
+      -0.0002,
+      0.237
+     ]
+    ],
+    "bytes": 519160,
+    "cast_shadows": true,
+    "colour": [
+     0.05,
+     0.05,
+     0.05
+    ],
+    "group": "pendant",
+    "material": "black",
+    "metalness": 0.0,
+    "roughness": 0.6,
+    "triangles": 4875,
+    "vertices": 7130
+   },
+   "urtp_pendant_estop.obj": {
+    "bbox": [
+     [
+      0.0103,
+      -0.0592,
+      0.0098
+     ],
+     [
+      0.0395,
+      -0.0437,
+      0.0392
+     ]
+    ],
+    "bytes": 63432,
+    "cast_shadows": true,
+    "colour": [
+     0.7,
+     0.03,
+     0.03
+    ],
+    "group": "pendant",
+    "material": "estop",
+    "metalness": 0.0,
+    "roughness": 0.35,
+    "triangles": 600,
+    "vertices": 892
+   },
+   "urtp_pendant_green.obj": {
+    "bbox": [
+     [
+      -0.0308,
+      -0.0412,
+      0.0186
+     ],
+     [
+      -0.0192,
+      -0.041,
+      0.0304
+     ]
+    ],
+    "bytes": 28310,
+    "cast_shadows": true,
+    "colour": [
+     0.05,
+     0.55,
+     0.1
+    ],
+    "group": "pendant",
+    "material": "green",
+    "metalness": 0.0,
+    "roughness": 0.4,
+    "triangles": 365,
+    "vertices": 399
+   },
+   "urtp_pendant_grey.obj": {
+    "bbox": [
+     [
+      -0.1458,
+      -0.0412,
+      0.0021
+     ],
+     [
+      0.1457,
+      0.0,
+      0.2277
+     ]
+    ],
+    "bytes": 1212172,
+    "cast_shadows": true,
+    "colour": [
+     0.45,
+     0.45,
+     0.45
+    ],
+    "group": "pendant",
+    "material": "grey",
+    "metalness": 0.3,
+    "roughness": 0.4,
+    "triangles": 9879,
+    "vertices": 16322
+   },
+   "urtp_pendant_screen.obj": {
+    "bbox": [
+     [
+      -0.1314,
+      -0.0369,
+      0.0467
+     ],
+     [
+      0.1308,
+      -0.0369,
+      0.2108
+     ]
+    ],
+    "bytes": 2254,
+    "cast_shadows": true,
+    "colour": [
+     0.03,
+     0.035,
+     0.045
+    ],
+    "group": "pendant",
+    "material": "screen",
+    "metalness": 0.0,
+    "roughness": 0.08,
+    "triangles": 28,
+    "vertices": 36
+   },
+   "urtp_pendant_yellow.obj": {
+    "bbox": [
+     [
+      -0.007,
+      -0.045,
+      0.0055
+     ],
+     [
+      0.0439,
+      -0.0127,
+      0.0435
+     ]
+    ],
+    "bytes": 67116,
+    "cast_shadows": true,
+    "colour": [
+     0.85,
+     0.72,
+     0.05
+    ],
+    "group": "pendant",
+    "material": "yellow",
+    "metalness": 0.0,
+    "roughness": 0.45,
+    "triangles": 798,
+    "vertices": 942
+   }
+  },
+  "frame": "pendant frame: origin at the bottom of the casing on its back-most plane, centred in x; screen towards -y, z up; x = -x_s, y = -(y_s - y_back), z = z_s - z_bottom (STEP metres), y_back = -30.7 mm, z_bottom = -127.9 mm",
+  "groups": {
+   "pendant": [
+    "urtp_pendant_back_1.obj",
+    "urtp_pendant_back_2.obj",
+    "urtp_pendant_bezel.obj",
+    "urtp_pendant_black.obj",
+    "urtp_pendant_estop.obj",
+    "urtp_pendant_green.obj",
+    "urtp_pendant_grey.obj",
+    "urtp_pendant_screen.obj",
+    "urtp_pendant_yellow.obj"
+   ]
+  },
+  "key_positions": {
+   "cable_cut_z_step_mm": 112.0,
+   "casing": {
+    "max": [
+     0.15,
+     -0.0067,
+     0.232
+    ],
+    "min": [
+     -0.15,
+     -0.0401,
+     0.0
+    ],
+    "size_mm": [
+     300.0,
+     33.3,
+     232.0
+    ]
+   },
+   "datasheet_mm": "300 x 231 x 50 (W x H x D, e-Series teach pendant, 12 inch screen)",
+   "overall": {
+    "max": [
+     0.15,
+     0.0,
+     0.237
+    ],
+    "min": [
+     -0.15,
+     -0.0592,
+     0.0
+    ],
+    "size_mm": [
+     300.0,
+     59.2,
+     237.0
+    ]
+   },
+   "screen": {
+    "max": [
+     0.1308,
+     -0.0369,
+     0.2108
+    ],
+    "min": [
+     -0.1314,
+     -0.0369,
+     0.0467
+    ],
+    "size_mm": [
+     262.2,
+     0.0,
+     164.1
+    ]
+   }
+  },
+  "notice": "(c) 2023 Universal Robots A/S. Use hereof is subject to Universal Robots A/S' Terms and Conditions for Use of Graphical Documentation.",
+  "source": "eSeries_TeachPendant.STEP",
+  "tessellation": {
+   "angle_rad": 0.6,
+   "deflection_mm": 0.8
+  },
+  "total_triangles": 54753
+ },
+ "terms_file": "universal-robots.com_legal_terms_and_conditions_for_use_of_graphical_documentation.txt"
+}

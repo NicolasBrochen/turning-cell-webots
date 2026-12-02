@@ -1,0 +1,739 @@
+{
+ "attribution": "CAD data: Rollon S.p.A. (Timken)",
+ "chain": {
+  "height": 0.05,
+  "k0": 4.5,
+  "length": 4.81416,
+  "loop_links": 7,
+  "loop_radius": 0.1,
+  "note": "loop centre x_l = (x_fixed + q + x_moving_rel + k0) / 2 (half the carriage speed); lower strand links x_fixed + i*pitch are static, upper strand links (q + x_moving_rel + j*pitch) move with the carriage; a link is shown when it starts before x_l - pitch (the loop body carries a stub link on each strand from x_l - pitch to x_l, slightly larger, that hides the overlap), otherwise parked 3 m below",
+  "pitch": 0.05,
+  "width": 0.091,
+  "x_fixed": -2.23,
+  "x_moving_rel": -0.13,
+  "y": 0.2188,
+  "z_loop": 0.1735,
+  "z_lower": 0.0735,
+  "z_upper": 0.2735
+ },
+ "dropped": [
+  {
+   "path": "CTU160_1S_RS160_EC Profile _With Air Connection",
+   "reason": "alternative variant (with air connection, not ordered)"
+  },
+  {
+   "path": "CTU160_1S_RS160_EC Profile _With Air Connection",
+   "reason": "alternative variant (with air connection, not ordered)"
+  },
+  {
+   "path": "CTU160_1S_RS160_EC Profile _With Air Connection",
+   "reason": "alternative variant (with air connection, not ordered)"
+  },
+  {
+   "path": "CTU160_1S_RS160_EC Profile _With Air Connection",
+   "reason": "alternative variant (with air connection, not ordered)"
+  },
+  {
+   "path": "CTU160_1S_RS160_EC Profile _With Air Connection",
+   "reason": "alternative variant (with air connection, not ordered)"
+  },
+  {
+   "path": "CTU160_1S_RS160_EC Profile _With Air Connection",
+   "reason": "alternative variant (with air connection, not ordered)"
+  },
+  {
+   "path": "CTU160_1S_RS160_EC Profile _With Air Connection",
+   "reason": "alternative variant (with air connection, not ordered)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  },
+  {
+   "path": "CTU160_1S_RS160_Leveling Feet_G003088",
+   "reason": "below the floor (anchor bolt)"
+  }
+ ],
+ "files": {
+  "ctu_cabinet_cabinet.obj": {
+   "bbox": [
+    [
+     -3.15,
+     0.3982,
+     0.0
+    ],
+    [
+     -2.644,
+     0.7052,
+     0.6037
+    ]
+   ],
+   "bytes": 353830,
+   "colour": [
+    0.84,
+    0.85,
+    0.84
+   ],
+   "group": "cabinet",
+   "material": "cabinet",
+   "triangles": 5336,
+   "vertices": 4068
+  },
+  "ctu_carriage_alu.obj": {
+   "bbox": [
+    [
+     -0.195,
+     -0.1014,
+     -0.05
+    ],
+    [
+     0.095,
+     0.291,
+     0.0335
+    ]
+   ],
+   "bytes": 1227421,
+   "colour": [
+    0.8,
+    0.81,
+    0.82
+   ],
+   "group": "carriage",
+   "material": "alu",
+   "triangles": 15494,
+   "vertices": 15408
+  },
+  "ctu_carriage_black.obj": {
+   "bbox": [
+    [
+     -0.1866,
+     -0.0951,
+     -0.068
+    ],
+    [
+     0.1866,
+     0.0951,
+     -0.01
+    ]
+   ],
+   "bytes": 31821,
+   "colour": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "group": "carriage",
+   "material": "black",
+   "triangles": 478,
+   "vertices": 498
+  },
+  "ctu_carriage_chain.obj": {
+   "bbox": [
+    [
+     -0.195,
+     0.1733,
+     0.0335
+    ],
+    [
+     -0.13,
+     0.2643,
+     0.0585
+    ]
+   ],
+   "bytes": 2043,
+   "colour": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "group": "carriage",
+   "material": "chain",
+   "triangles": 24,
+   "vertices": 44
+  },
+  "ctu_carriage_grey.obj": {
+   "bbox": [
+    [
+     -0.214,
+     -0.095,
+     -0.0993
+    ],
+    [
+     0.214,
+     0.1205,
+     -0.05
+    ]
+   ],
+   "bytes": 1490663,
+   "colour": [
+    0.53,
+    0.53,
+    0.53
+   ],
+   "group": "carriage",
+   "material": "grey",
+   "triangles": 18628,
+   "vertices": 19932
+  },
+  "ctu_carriage_white.obj": {
+   "bbox": [
+    [
+     -0.1941,
+     -0.0952,
+     -0.068
+    ],
+    [
+     0.1941,
+     0.0952,
+     -0.056
+    ]
+   ],
+   "bytes": 33616,
+   "colour": [
+    0.92,
+    0.92,
+    0.92
+   ],
+   "group": "carriage",
+   "material": "white",
+   "triangles": 448,
+   "vertices": 544
+  },
+  "ctu_chain_link_a.obj": {
+   "bbox": [
+    [
+     -0.0235,
+     -0.0455,
+     -0.025
+    ],
+    [
+     0.0235,
+     0.0455,
+     0.025
+    ]
+   ],
+   "bytes": 7021,
+   "group": "chain link",
+   "material": "chain",
+   "triangles": 80,
+   "vertices": 144
+  },
+  "ctu_chain_link_b.obj": {
+   "bbox": [
+    [
+     -0.0235,
+     -0.044,
+     -0.025
+    ],
+    [
+     0.0235,
+     0.044,
+     0.025
+    ]
+   ],
+   "bytes": 6877,
+   "group": "chain link",
+   "material": "chain",
+   "triangles": 80,
+   "vertices": 144
+  },
+  "ctu_chain_link_stub.obj": {
+   "bbox": [
+    [
+     -0.0242,
+     -0.0469,
+     -0.0257
+    ],
+    [
+     0.0242,
+     0.0469,
+     0.0257
+    ]
+   ],
+   "bytes": 7648,
+   "group": "chain link",
+   "material": "chain",
+   "triangles": 80,
+   "vertices": 144
+  },
+  "ctu_static_alu.obj": {
+   "bbox": [
+    [
+     -2.494,
+     -0.08,
+     0.023
+    ],
+    [
+     2.494,
+     0.3015,
+     0.1395
+    ]
+   ],
+   "bytes": 830810,
+   "colour": [
+    0.8,
+    0.81,
+    0.82
+   ],
+   "group": "static",
+   "material": "alu",
+   "triangles": 10838,
+   "vertices": 11975
+  },
+  "ctu_static_black.obj": {
+   "bbox": [
+    [
+     -2.504,
+     -0.0549,
+     0.1355
+    ],
+    [
+     2.504,
+     0.0549,
+     0.1532
+    ]
+   ],
+   "bytes": 42678,
+   "colour": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "group": "static",
+   "material": "black",
+   "triangles": 728,
+   "vertices": 472
+  },
+  "ctu_static_chain.obj": {
+   "bbox": [
+    [
+     -2.29,
+     0.1733,
+     0.0485
+    ],
+    [
+     -2.23,
+     0.2643,
+     0.0735
+    ]
+   ],
+   "bytes": 2027,
+   "colour": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "group": "static",
+   "material": "chain",
+   "triangles": 24,
+   "vertices": 44
+  },
+  "ctu_static_dark.obj": {
+   "bbox": [
+    [
+     -2.6474,
+     0.083,
+     0.0306
+    ],
+    [
+     2.0931,
+     0.3499,
+     0.1613
+    ]
+   ],
+   "bytes": 285352,
+   "colour": [
+    0.22,
+    0.22,
+    0.23
+   ],
+   "group": "static",
+   "material": "dark",
+   "triangles": 3668,
+   "vertices": 4092
+  },
+  "ctu_static_grey_1.obj": {
+   "bbox": [
+    [
+     -2.652,
+     -0.0798,
+     0.0232
+    ],
+    [
+     2.652,
+     0.1067,
+     0.1606
+    ]
+   ],
+   "bytes": 1746325,
+   "colour": [
+    0.53,
+    0.53,
+    0.53
+   ],
+   "group": "static",
+   "material": "grey",
+   "triangles": 21721,
+   "vertices": 21691
+  },
+  "ctu_static_grey_2.obj": {
+   "bbox": [
+    [
+     -2.6455,
+     0.0011,
+     0.0324
+    ],
+    [
+     2.1202,
+     0.222,
+     0.1595
+    ]
+   ],
+   "bytes": 796900,
+   "colour": [
+    0.53,
+    0.53,
+    0.53
+   ],
+   "group": "static",
+   "material": "grey",
+   "triangles": 10562,
+   "vertices": 9971
+  },
+  "ctu_static_steel.obj": {
+   "bbox": [
+    [
+     -2.6429,
+     -0.155,
+     0.0
+    ],
+    [
+     2.494,
+     0.155,
+     0.1568
+    ]
+   ],
+   "bytes": 1532144,
+   "colour": [
+    0.7,
+    0.71,
+    0.73
+   ],
+   "group": "static",
+   "material": "steel",
+   "triangles": 19160,
+   "vertices": 22384
+  },
+  "ctu_static_yellow.obj": {
+   "bbox": [
+    [
+     -2.4235,
+     0.0925,
+     0.0822
+    ],
+    [
+     2.0835,
+     0.1015,
+     0.0937
+    ]
+   ],
+   "bytes": 38141,
+   "colour": [
+    0.95,
+    0.8,
+    0.1
+   ],
+   "group": "static",
+   "material": "yellow",
+   "triangles": 483,
+   "vertices": 555
+  }
+ },
+ "frame": "rail frame: origin on the floor at the centre of the rail length, x = rail axis towards the idler head, y towards the energy chain / motor / cabinet side, z up; x = (-z_s - 2582 mm), y = -x_s, z = y_s",
+ "groups": {
+  "cabinet": {
+   "note": "Rollon electrical cabinet, optional in the PROTO",
+   "origin": [
+    0,
+    0,
+    0
+   ]
+  },
+  "carriage": {
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "note": "origin = robot mounting point; joint position q puts it at (q, 0, 0.215)",
+   "origin_in_cad_pose": [
+    2.25,
+    0.0,
+    0.215
+   ]
+  },
+  "static": {
+   "origin": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "kept_parts": [
+  "CTU160_1S_Cabin Box",
+  "CTU160_1S_D162RxxxxxyR_GD16C4R / CTU160_1S_CTU160_1S_RS160_Proximity",
+  "CTU160_1S_D162RxxxxxyR_GD16C4R / CTU160_1S_GD16C4R",
+  "CTU160_1S_D162RxxxxxyR_GD16C4R / CTU160_1S_RS160_Drive Head",
+  "CTU160_1S_D162RxxxxxyR_GD16C4R / CTU160_1S_RS160_Idler Head",
+  "CTU160_1S_D162RxxxxxyR_GD16C4R / CTU160_1S_RS160_Profile_Profile_YZP_DZCH_1610",
+  "CTU160_1S_EC Mounting Bkt",
+  "CTU160_1S_EC Support Bkt",
+  "CTU160_1S_Lift Kit-UR10 & UR16_1006156",
+  "CTU160_1S_RS120_Carriage Distribution Blk_1006158",
+  "CTU160_1S_RS160_EC Profile _Without Air Connection",
+  "CTU160_1S_RS160_Leveling Feet_G003088",
+  "CTU160_1S_RS160_Motor & Gearbox-Horizontal Delta 230V 1"
+ ],
+ "key_positions": {
+  "cad_pose_q": 2.25,
+  "carriage_flag_rel_x": -0.17225,
+  "chain_links": {
+   "lower": 88,
+   "upper": 46
+  },
+  "feet_z": [
+   0.0,
+   0.057
+  ],
+  "flag_length": 0.0155,
+  "heads_x": [
+   -2.652,
+   2.652
+  ],
+  "joint": "rail motor: SliderJoint along +x, position = x of the carriage centre (lift-kit centre) on the rail; 0 = carriage centred on the rail = middle of the mechanical travel",
+  "margin_to_stops": [
+   0.0225,
+   0.0225
+  ],
+  "mechanical_stops": [
+   -2.2725,
+   2.2725
+  ],
+  "mechanical_travel": 4.545,
+  "motor_limits": [
+   -2.25,
+   2.25
+  ],
+  "overall_length": 5.304,
+  "profile_section": "160 x 117 mm",
+  "profile_x": [
+   -2.504,
+   2.504
+  ],
+  "profile_z": [
+   0.023,
+   0.14
+  ],
+  "robot_mount": {
+   "bolt_pattern": "4 x D 8.3 mm (M8) on PCD 170 mm at 45 deg (UR e-series base: 4 x M8 on D 170) + 2 x D 8 mm dowel holes at (x -0.010, y +-0.060)",
+   "carriage_top_z": 0.165,
+   "frame": "carriage origin = centre of the lift-kit top face, x along the rail, z up",
+   "lift_kit": "190 x 190 x 50 mm",
+   "mark": "orientation groove at y = -0.090 (x_s = +90)",
+   "z": 0.215
+  },
+  "rollon_dynamics": {
+   "max_acceleration": 3.0,
+   "max_speed": 1.5,
+   "source": "Rollon Cobot Transfer Unit leaflet 2022-09 (CTU range, 'optimized for UR': V = 1.5 m/s, A = 3 m/s2); stroke 500 mm steps, max 5500 mm"
+  },
+  "sensor_face_z": 0.1256,
+  "sensor_note": "joint position at which the carriage flag is centred over each sensor; the M12 sensors (D 12 mm) see the 15.5 mm flag over ~ +-14 mm around these values",
+  "sensor_trigger_q": {
+   "drive_limit": -2.24675,
+   "home": -2.21675,
+   "idler_limit": 2.25125
+  },
+  "sensors_x": {
+   "drive_limit": -2.419,
+   "home": -2.389,
+   "idler_limit": 2.079
+  },
+  "sensors_y": 0.097,
+  "stroke": 4.5
+ },
+ "licence": "no licence notice in the STEP file; Rollon CAD models are distributed through rollon.com / TraceParts under their terms of use - meshes = format conversion only, keep the attribution, ask Rollon before redistributing them",
+ "parameters": {
+  "angle_rad": 0.35,
+  "deflection_mm": 0.3,
+  "min_diag_mm": 4.0
+ },
+ "source": "CTU160-1S-05304-H-UR10-16.step",
+ "total_triangles": 107592,
+ "tray_bbox_mm_after_cut": [
+  [
+   -301.5,
+   29.5,
+   -4882.0
+  ],
+  [
+   -80.0,
+   139.5,
+   -222.0
+  ]
+ ],
+ "units": "metres"
+}

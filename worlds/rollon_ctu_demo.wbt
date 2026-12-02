@@ -1,0 +1,41 @@
+#VRML_SIM R2025a utf8
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "../protos/RollonCTU.proto"
+EXTERNPROTO "../protos/UR12eCad.proto"
+WorldInfo {
+  info [ "Rollon CTU160-1S 7th axis (CAD data: Rollon S.p.A. (Timken), meshes from tools/rollon_ctu_to_proto.py)"
+         "carrying a UR12e (CAD data: Universal Robots A/S) on the UR10/UR16 lift kit"
+         "Controller ctu_demo: carriage back and forth over the 4500 mm stroke (1.5 m/s, 3 m/s2), animated energy chain;"
+         "ctu_demo \"arm\" moves the arm a little" ]
+  title "Rollon CTU demo"
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation -0.2045 0.1611 0.9655 1.4224
+  position 0.45 -5.6 2.6
+  near 0.05
+}
+TexturedBackground {
+  texture "factory"
+}
+TexturedBackgroundLight {
+  texture "factory"
+}
+RectangleArena {
+  floorSize 8 4
+  floorTileSize 1 1
+  wallHeight 0.3
+}
+DEF CTU RollonCTU {
+  controller "ctu_demo"
+  supervisor TRUE
+  railPosition 0
+  robotSlot [
+    DEF UR UR12eCad {
+      controller "ctu_demo"
+      controllerArgs [ "arm" ]
+    }
+  ]
+}
